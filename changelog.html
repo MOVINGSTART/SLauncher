@@ -10,7 +10,7 @@
   <meta property="og:description" content="StarCraft: Remastered 통합 런처 SLauncher의 전체 버전별 업데이트 기록" />
   <meta property="og:image" content="./assets/img/logo.png" />
   <link rel="icon" href="./favicon.ico" />
-  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.743-1" />
+  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.744-1" />
 </head>
 <body id="top" class="changelog-page">
   <div class="starfield" aria-hidden="true"></div>
@@ -111,7 +111,7 @@
             <div class="hero-pill cl-pill">
               <span data-i18n="clPillLabel">Release History</span>
               <span class="dot">·</span>
-              <span id="hero-version">v0.6.743</span>
+              <span id="hero-version">v0.6.744</span>
             </div>
             <h1 class="cl-title" data-i18n="patchTitle">패치 내역</h1>
             <p class="cl-subtitle" data-i18n="patchSub">
@@ -122,11 +122,11 @@
           <div class="cl-stat-cards">
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatLatest">현재 최신 버전</span>
-              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.743</strong>
+              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.744</strong>
             </div>
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatTotal">누적 릴리스 기록</span>
-              <strong id="cl-total-count" class="cl-stat-val">42</strong>
+              <strong id="cl-total-count" class="cl-stat-val">43</strong>
             </div>
           </div>
         </div>
@@ -172,9 +172,13 @@
           <div class="cl-sidebar-box">
             <div class="cl-sidebar-title" data-i18n="clSidebarTitle">버전 바로가기</div>
             <nav id="cl-version-nav" class="cl-version-nav">
-              <a href="#ver-v0-6-743" class="cl-ver-link active" data-target-ver="v0.6.743">
-                <span class="cl-ver-name">v0.6.743</span>
+              <a href="#ver-v0-6-744" class="cl-ver-link active" data-target-ver="v0.6.744">
+                <span class="cl-ver-name">v0.6.744</span>
                 <span class="cl-ver-dot-latest">NEW</span>
+              </a>
+              <a href="#ver-v0-6-743" class="cl-ver-link" data-target-ver="v0.6.743">
+                <span class="cl-ver-name">v0.6.743</span>
+                <span class="cl-ver-mini-date">11.28</span>
               </a>
               <a href="#ver-v0-6-742" class="cl-ver-link" data-target-ver="v0.6.742">
                 <span class="cl-ver-name">v0.6.742</span>
@@ -343,13 +347,13 @@
             </nav>
 
             <div class="cl-sidebar-cta">
-              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.743/SLauncher-0.6.743-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
+              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.744/SLauncher-0.6.744-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                   <polyline points="7 10 12 15 17 10"/>
                   <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                <span id="btn-download-label">v0.6.743 다운로드</span>
+                <span id="btn-download-label">v0.6.744 다운로드</span>
               </a>
             </div>
           </div>
@@ -365,12 +369,41 @@
           </div>
 
           <div class="patch-timeline cl-rail-timeline">
-            <!-- v0.6.743 (Latest) -->
-            <article id="ver-v0-6-743" class="patch-card patch-card-latest" data-patch-ver="v0.6.743">
+            <!-- v0.6.744 (Latest) -->
+            <article id="ver-v0-6-744" class="patch-card patch-card-latest" data-patch-ver="v0.6.744">
+              <div class="patch-head">
+                <div class="patch-ver-group">
+                  <span class="patch-ver">v0.6.744</span>
+                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
+                </div>
+                <time class="patch-date" datetime="2026-11-28">2026.11.28</time>
+              </div>
+              <p class="patch-summary" data-i18n="p744Summary">사용자 지정 게임·방 자동 새로고침 반응성 개선, 맵 파일명 조회 모듈 캐시 최적화 및 K런처 단독·병행 호환성 강화</p>
+              <ul class="patch-list">
+                <li data-cat="perf">
+                  <span class="patch-tag tag-perf" data-i18n="tagPerf">성능</span>
+                  <span data-i18n="p744Item1">사용자 지정 게임에서 방을 클릭해 맵 파일명을 조회할 때 SDetector·kDetector 모듈 주소를 즉시 캐시하고 불필요한 반복 모듈 스냅샷 호출과 초기 대기 지연을 제거하여 방 탐색 및 자동 새로고침 반응성을 높였습니다.</span>
+                </li>
+                <li data-cat="fix">
+                  <span class="patch-tag tag-fix" data-i18n="tagFix">수정</span>
+                  <span data-i18n="p744Item2">구형 웹 버전 K런처 프로세스가 창 없이 백그라운드 파이프만 점유한 경우에도 S런처 초기 엔진 연결이 30초간 대기하지 않고 즉시 정상 연결되도록 실제 오프라인 K런처 판별 조건을 정밀화했습니다.</span>
+                </li>
+                <li data-cat="security">
+                  <span class="patch-tag tag-compat" data-i18n="tagCompat">호환</span>
+                  <span data-i18n="p744Item3">K런처와 S런처를 번갈아 실행하거나 종료할 때 공유 설정 파일(config.json)의 기존 K런처 사용자 닉네임과 오버레이·차트 표시 항목이 덮어써지지 않고 그대로 유지되도록 개선했습니다.</span>
+                </li>
+                <li data-cat="security">
+                  <span class="patch-tag tag-compat" data-i18n="tagCompat">호환</span>
+                  <span data-i18n="p744Item4">K런처 오프라인 단독 엔진과 동시 실행 시 주입 직전 직렬화 잠금 구간에서 외부 모듈 로드 여부를 재검증하여 중복 주입 경쟁 조건을 원천 차단했습니다.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- v0.6.743 -->
+            <article id="ver-v0-6-743" class="patch-card" data-patch-ver="v0.6.743">
               <div class="patch-head">
                 <div class="patch-ver-group">
                   <span class="patch-ver">v0.6.743</span>
-                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
                 </div>
                 <time class="patch-date" datetime="2026-11-28">2026.11.28</time>
               </div>
