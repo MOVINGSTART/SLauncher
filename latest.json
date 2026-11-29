@@ -1,30 +1,30 @@
 {
-    "version":  "0.6.744",
+    "version":  "0.6.745",
     "minimumVersion":  "0.0.0",
     "force":  false,
-    "tag_name":  "v0.6.744",
-    "pub_date":  "2026-11-28T13:59:03Z",
-    "notes":  "SLauncher v0.6.744 Official Release",
-    "downloadUrl":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.744/SLauncher_v0.6.744.zip",
-    "sha256":  "718e28cbd1e7d4546b8cf5d86188b01bd6ff3c4d865bb0597892e03452a561a1",
-    "setup_file":  "SLauncher-0.6.744-win-setup.exe",
-    "setup_size":  84239604,
-    "setup_sha256":  "18ddc754f2e1e3710b7d0830217f8230d8ee4d6bda8cf922b087650caf20279d",
-    "setup_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.744/SLauncher-0.6.744-win-setup.exe",
-    "portable_file":  "SLauncher_v0.6.744.zip",
-    "portable_size":  83657844,
-    "portable_sha256":  "718e28cbd1e7d4546b8cf5d86188b01bd6ff3c4d865bb0597892e03452a561a1",
-    "portable_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.744/SLauncher_v0.6.744.zip",
+    "tag_name":  "v0.6.745",
+    "pub_date":  "2026-11-29T14:55:50Z",
+    "notes":  "SLauncher v0.6.745 Official Release",
+    "downloadUrl":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.745/SLauncher_v0.6.745.zip",
+    "sha256":  "8254f0ee4165f5be561549e070769d42728b3a212d491ac073e7b94c484f4c36",
+    "setup_file":  "SLauncher-0.6.745-win-setup.exe",
+    "setup_size":  84324687,
+    "setup_sha256":  "1ca1bedc17f38c2646e4980be9475fa8ee59a01a5b5750d7f80f3016d65d7846",
+    "setup_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.745/SLauncher-0.6.745-win-setup.exe",
+    "portable_file":  "SLauncher_v0.6.745.zip",
+    "portable_size":  83742927,
+    "portable_sha256":  "8254f0ee4165f5be561549e070769d42728b3a212d491ac073e7b94c484f4c36",
+    "portable_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.745/SLauncher_v0.6.745.zip",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.744/SLauncher_v0.6.744.zip",
-                                             "sha256":  "718e28cbd1e7d4546b8cf5d86188b01bd6ff3c4d865bb0597892e03452a561a1",
-                                             "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.744/SLauncher-0.6.744-win-setup.exe"
+                                             "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.745/SLauncher_v0.6.745.zip",
+                                             "sha256":  "8254f0ee4165f5be561549e070769d42728b3a212d491ac073e7b94c484f4c36",
+                                             "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.745/SLauncher-0.6.745-win-setup.exe"
                                          },
                       "windows-x86":  {
-                                          "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.744/SLauncher_v0.6.744.zip",
-                                          "sha256":  "718e28cbd1e7d4546b8cf5d86188b01bd6ff3c4d865bb0597892e03452a561a1",
-                                          "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.744/SLauncher-0.6.744-win-setup.exe"
+                                          "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.745/SLauncher_v0.6.745.zip",
+                                          "sha256":  "8254f0ee4165f5be561549e070769d42728b3a212d491ac073e7b94c484f4c36",
+                                          "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.745/SLauncher-0.6.745-win-setup.exe"
                                       }
                   }
 }
