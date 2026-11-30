@@ -10,7 +10,7 @@
   <meta property="og:description" content="StarCraft: Remastered 통합 런처 SLauncher의 전체 버전별 업데이트 기록" />
   <meta property="og:image" content="./assets/img/logo.png" />
   <link rel="icon" href="./favicon.ico" />
-  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.746-1" />
+  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.747-1" />
 </head>
 <body id="top" class="changelog-page">
   <div class="starfield" aria-hidden="true"></div>
@@ -111,7 +111,7 @@
             <div class="hero-pill cl-pill">
               <span data-i18n="clPillLabel">Release History</span>
               <span class="dot">·</span>
-              <span id="hero-version">v0.6.746</span>
+              <span id="hero-version">v0.6.747</span>
             </div>
             <h1 class="cl-title" data-i18n="patchTitle">패치 내역</h1>
             <p class="cl-subtitle" data-i18n="patchSub">
@@ -122,11 +122,11 @@
           <div class="cl-stat-cards">
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatLatest">현재 최신 버전</span>
-              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.746</strong>
+              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.747</strong>
             </div>
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatTotal">누적 릴리스 기록</span>
-              <strong id="cl-total-count" class="cl-stat-val">45</strong>
+              <strong id="cl-total-count" class="cl-stat-val">46</strong>
             </div>
           </div>
         </div>
@@ -172,9 +172,13 @@
           <div class="cl-sidebar-box">
             <div class="cl-sidebar-title" data-i18n="clSidebarTitle">버전 바로가기</div>
             <nav id="cl-version-nav" class="cl-version-nav">
-              <a href="#ver-v0-6-746" class="cl-ver-link active" data-target-ver="v0.6.746">
-                <span class="cl-ver-name">v0.6.746</span>
+              <a href="#ver-v0-6-747" class="cl-ver-link active" data-target-ver="v0.6.747">
+                <span class="cl-ver-name">v0.6.747</span>
                 <span class="cl-ver-dot-latest">NEW</span>
+              </a>
+              <a href="#ver-v0-6-746" class="cl-ver-link" data-target-ver="v0.6.746">
+                <span class="cl-ver-name">v0.6.746</span>
+                <span class="cl-ver-mini-date">11.30</span>
               </a>
               <a href="#ver-v0-6-745" class="cl-ver-link" data-target-ver="v0.6.745">
                 <span class="cl-ver-name">v0.6.745</span>
@@ -355,13 +359,13 @@
             </nav>
 
             <div class="cl-sidebar-cta">
-              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.746/SLauncher-0.6.746-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
+              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.747/SLauncher-0.6.747-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                   <polyline points="7 10 12 15 17 10"/>
                   <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                <span id="btn-download-label">v0.6.746 다운로드</span>
+                <span id="btn-download-label">v0.6.747 다운로드</span>
               </a>
             </div>
           </div>
@@ -377,12 +381,37 @@
           </div>
 
           <div class="patch-timeline cl-rail-timeline">
-            <!-- v0.6.746 (Latest) -->
-            <article id="ver-v0-6-746" class="patch-card patch-card-latest" data-patch-ver="v0.6.746">
+            <!-- v0.6.747 (Latest) -->
+            <article id="ver-v0-6-747" class="patch-card patch-card-latest" data-patch-ver="v0.6.747">
+              <div class="patch-head">
+                <div class="patch-ver-group">
+                  <span class="patch-ver">v0.6.747</span>
+                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
+                </div>
+                <time class="patch-date" datetime="2026-11-30">2026.11.30</time>
+              </div>
+              <p class="patch-summary" data-i18n="p747Summary">대기실 (핵 사용자) · (블랙리스트: 인라인 사유) 배지 분리 표시, 초기 실행 시 간헐적 친구창 0명 고정 버그 해결 및 멀티플레이 인게임 공지 표준 채팅 전송 경로 안정화</p>
+              <ul class="patch-list">
+                <li data-cat="new">
+                  <span class="patch-tag tag-new" data-i18n="tagNew">신규</span>
+                  <span data-i18n="p747Item1">멀티플레이 대기실 슬롯과 로비 매니저(Ctrl+L)·런처 감지 목록에서 전역 확정 핵 계정은 『(핵 사용자)』 전용 배지로, 개인 차단 계정은 내 메모를 최우선 반영한 『(블랙리스트: 사유)』 인라인 배지(최대 12자 요약 및 마우스오버 전체 툴팁 지원)로 명확히 분리 표시하도록 개선했습니다. (양쪽 모두 자동 강퇴 동일 적용, 사유 표시 ON/OFF 토글 지원)</span>
+                </li>
+                <li data-cat="fix">
+                  <span class="patch-tag tag-fix" data-i18n="tagFix">수정</span>
+                  <span data-i18n="p747Item2">런처 및 스타크래프트 초기 실행 구간에서 Battle.net 친구 데이터가 완전히 수신되기 전에 빈 스냅샷이 조기 잠기며 채널 친구창이 『0명』으로 고정되던 간헐적 버그를 근본 해결하고, 지연 수신 시에도 즉시 정상 동기화되도록 보강했습니다.</span>
+                </li>
+                <li data-cat="security">
+                  <span class="patch-tag tag-security" data-i18n="tagSecurity">보안</span>
+                  <span data-i18n="p747Item3">멀티플레이 인게임 공지 전송을 표준 Storm 공개 채팅 경로로 일원화하고 불필요한 턴 스트림 직접 패킷 주입 폴백이 발동하지 않도록 고정하여 멀티플레이 세션 호환성과 패킷 안정성을 높였습니다.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- v0.6.746 -->
+            <article id="ver-v0-6-746" class="patch-card" data-patch-ver="v0.6.746">
               <div class="patch-head">
                 <div class="patch-ver-group">
                   <span class="patch-ver">v0.6.746</span>
-                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
                 </div>
                 <time class="patch-date" datetime="2026-11-30">2026.11.30</time>
               </div>
@@ -1505,6 +1534,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./assets/js/main.js?v=0.6.743-2"></script>
+  <script src="./assets/js/main.js?v=0.6.747-1"></script>
 </body>
 </html>
