@@ -10,7 +10,7 @@
   <meta property="og:description" content="StarCraft: Remastered 통합 런처 SLauncher의 전체 버전별 업데이트 기록" />
   <meta property="og:image" content="./assets/img/logo.png" />
   <link rel="icon" href="./favicon.ico" />
-  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.747-2" />
+  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.748-1" />
 </head>
 <body id="top" class="changelog-page">
   <div class="starfield" aria-hidden="true"></div>
@@ -111,7 +111,7 @@
             <div class="hero-pill cl-pill">
               <span data-i18n="clPillLabel">Release History</span>
               <span class="dot">·</span>
-              <span id="hero-version">v0.6.747</span>
+              <span id="hero-version">v0.6.748</span>
             </div>
             <h1 class="cl-title" data-i18n="patchTitle">패치 내역</h1>
             <p class="cl-subtitle" data-i18n="patchSub">
@@ -122,11 +122,11 @@
           <div class="cl-stat-cards">
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatLatest">현재 최신 버전</span>
-              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.747</strong>
+              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.748</strong>
             </div>
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatTotal">누적 릴리스 기록</span>
-              <strong id="cl-total-count" class="cl-stat-val">46</strong>
+              <strong id="cl-total-count" class="cl-stat-val">47</strong>
             </div>
           </div>
         </div>
@@ -172,9 +172,13 @@
           <div class="cl-sidebar-box">
             <div class="cl-sidebar-title" data-i18n="clSidebarTitle">버전 바로가기</div>
             <nav id="cl-version-nav" class="cl-version-nav">
-              <a href="#ver-v0-6-747" class="cl-ver-link active" data-target-ver="v0.6.747">
-                <span class="cl-ver-name">v0.6.747</span>
+              <a href="#ver-v0-6-748" class="cl-ver-link active" data-target-ver="v0.6.748">
+                <span class="cl-ver-name">v0.6.748</span>
                 <span class="cl-ver-dot-latest">NEW</span>
+              </a>
+              <a href="#ver-v0-6-747" class="cl-ver-link" data-target-ver="v0.6.747">
+                <span class="cl-ver-name">v0.6.747</span>
+                <span class="cl-ver-mini-date">11.30</span>
               </a>
               <a href="#ver-v0-6-746" class="cl-ver-link" data-target-ver="v0.6.746">
                 <span class="cl-ver-name">v0.6.746</span>
@@ -359,13 +363,13 @@
             </nav>
 
             <div class="cl-sidebar-cta">
-              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.747/SLauncher-0.6.747-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
+              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.748/SLauncher-0.6.748-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                   <polyline points="7 10 12 15 17 10"/>
                   <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                <span id="btn-download-label">v0.6.747 다운로드</span>
+                <span id="btn-download-label">v0.6.748 다운로드</span>
               </a>
             </div>
           </div>
@@ -381,12 +385,29 @@
           </div>
 
           <div class="patch-timeline cl-rail-timeline">
-            <!-- v0.6.747 (Latest) -->
-            <article id="ver-v0-6-747" class="patch-card patch-card-latest" data-patch-ver="v0.6.747">
+            <!-- v0.6.748 (Latest) -->
+            <article id="ver-v0-6-748" class="patch-card patch-card-latest" data-patch-ver="v0.6.748">
+              <div class="patch-head">
+                <div class="patch-ver-group">
+                  <span class="patch-ver">v0.6.748</span>
+                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
+                </div>
+                <time class="patch-date" datetime="2026-11-30">2026.11.30</time>
+              </div>
+              <p class="patch-summary" data-i18n="p748Summary">빠른 시작 창 2버튼 UI 복구 및 스타 실행 전 Ctrl+H 단축키 설정 화면 정리</p>
+              <ul class="patch-list">
+                <li data-cat="fix">
+                  <span class="patch-tag tag-fix" data-i18n="tagFix">수정</span>
+                  <span data-i18n="p748Item1">실행 직후 빠른 시작 창에서 불필요하게 표시되던 보조 버튼을 제거하여 원래의 깔끔한 2버튼(배틀넷 실행 / 스타 실행) 화면 구성을 복구했으며, 스타크래프트 실행 전에도 Ctrl+H 단축키로 도우미 및 설정 창을 바로 열 수 있는 기능은 그대로 유지했습니다.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- v0.6.747 -->
+            <article id="ver-v0-6-747" class="patch-card" data-patch-ver="v0.6.747">
               <div class="patch-head">
                 <div class="patch-ver-group">
                   <span class="patch-ver">v0.6.747</span>
-                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
                 </div>
                 <time class="patch-date" datetime="2026-11-30">2026.11.30</time>
               </div>
@@ -414,7 +435,7 @@
                 </li>
                 <li data-cat="new">
                   <span class="patch-tag tag-new" data-i18n="tagNew">신규</span>
-                  <span data-i18n="p747Item6">런처 실행 후 스타크래프트를 켜기 전에도 Ctrl+H 단축키 또는 빠른 시작 화면 버튼으로 도우미/설정 창을 바로 열어 미리 설정할 수 있도록 개선했습니다. 또한 시계 표시, 방 입장/게임 시작 안내 문구, 정보 차트, 전적/승률 등 사용자가 꺼둔 화면 설정이 실행 직후나 배틀넷 로그인 시 다시 켜지던 문제를 영구 설정 파일(user_prefs.json) 우선 적용으로 완전히 해결했습니다.</span>
+                  <span data-i18n="p747Item6">런처 실행 후 스타크래프트를 켜기 전에도 Ctrl+H 단축키로 도우미/설정 창을 바로 열어 미리 설정할 수 있도록 개선했습니다. 또한 시계 표시, 방 입장/게임 시작 안내 문구, 정보 차트, 전적/승률 등 사용자가 꺼둔 화면 설정이 실행 직후나 배틀넷 로그인 시 다시 켜지던 문제를 영구 설정 파일(user_prefs.json) 우선 적용으로 완전히 해결했습니다.</span>
                 </li>
                 <li data-cat="fix">
                   <span class="patch-tag tag-fix" data-i18n="tagFix">수정</span>
@@ -1558,6 +1579,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./assets/js/main.js?v=0.6.747-2"></script>
+  <script src="./assets/js/main.js?v=0.6.748-1"></script>
 </body>
 </html>
