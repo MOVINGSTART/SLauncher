@@ -10,7 +10,7 @@
   <meta property="og:description" content="StarCraft: Remastered 통합 런처 SLauncher의 전체 버전별 업데이트 기록" />
   <meta property="og:image" content="./assets/img/logo.png" />
   <link rel="icon" href="./favicon.ico" />
-  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.750-1" />
+  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.751-1" />
 </head>
 <body id="top" class="changelog-page">
   <div class="starfield" aria-hidden="true"></div>
@@ -111,7 +111,7 @@
             <div class="hero-pill cl-pill">
               <span data-i18n="clPillLabel">Release History</span>
               <span class="dot">·</span>
-              <span id="hero-version">v0.6.750</span>
+              <span id="hero-version">v0.6.751</span>
             </div>
             <h1 class="cl-title" data-i18n="patchTitle">패치 내역</h1>
             <p class="cl-subtitle" data-i18n="patchSub">
@@ -122,11 +122,11 @@
           <div class="cl-stat-cards">
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatLatest">현재 최신 버전</span>
-              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.750</strong>
+              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.751</strong>
             </div>
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatTotal">누적 릴리스 기록</span>
-              <strong id="cl-total-count" class="cl-stat-val">49</strong>
+              <strong id="cl-total-count" class="cl-stat-val">50</strong>
             </div>
           </div>
         </div>
@@ -172,9 +172,13 @@
           <div class="cl-sidebar-box">
             <div class="cl-sidebar-title" data-i18n="clSidebarTitle">버전 바로가기</div>
             <nav id="cl-version-nav" class="cl-version-nav">
-              <a href="#ver-v0-6-750" class="cl-ver-link active" data-target-ver="v0.6.750">
-                <span class="cl-ver-name">v0.6.750</span>
+              <a href="#ver-v0-6-751" class="cl-ver-link active" data-target-ver="v0.6.751">
+                <span class="cl-ver-name">v0.6.751</span>
                 <span class="cl-ver-dot-latest">NEW</span>
+              </a>
+              <a href="#ver-v0-6-750" class="cl-ver-link" data-target-ver="v0.6.750">
+                <span class="cl-ver-name">v0.6.750</span>
+                <span class="cl-ver-mini-date">12.01</span>
               </a>
               <a href="#ver-v0-6-749" class="cl-ver-link" data-target-ver="v0.6.749">
                 <span class="cl-ver-name">v0.6.749</span>
@@ -371,13 +375,13 @@
             </nav>
 
             <div class="cl-sidebar-cta">
-              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.750/SLauncher-0.6.750-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
+              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.751/SLauncher-0.6.751-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                   <polyline points="7 10 12 15 17 10"/>
                   <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                <span id="btn-download-label">v0.6.750 다운로드</span>
+                <span id="btn-download-label">v0.6.751 다운로드</span>
               </a>
             </div>
           </div>
@@ -393,12 +397,41 @@
           </div>
 
           <div class="patch-timeline cl-rail-timeline">
-            <!-- v0.6.750 (Latest) -->
-            <article id="ver-v0-6-750" class="patch-card patch-card-latest" data-patch-ver="v0.6.750">
+            <!-- v0.6.751 (Latest) -->
+            <article id="ver-v0-6-751" class="patch-card patch-card-latest" data-patch-ver="v0.6.751">
+              <div class="patch-head">
+                <div class="patch-ver-group">
+                  <span class="patch-ver">v0.6.751</span>
+                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
+                </div>
+                <time class="patch-date" datetime="2026-12-03">2026.12.03</time>
+              </div>
+              <p class="patch-summary" data-i18n="p751Summary">배틀넷 대기실·인게임 강제 추방 패킷 실시간 무력화, 초면 입장자 배틀넷 프로필 사전 검증, 나를 강퇴한 방장 자동 맞강퇴, 슬롯 교체 오강퇴 방지 안전장치 및 EUD 유즈맵 리플레이 자동 저장</p>
+              <ul class="patch-list">
+                <li data-cat="security">
+                  <span class="patch-tag tag-security" data-i18n="tagSecurity">보안</span>
+                  <span data-i18n="p751Item1">배틀넷 대기실과 인게임 전 구간에서 외부 강제 추방·방폭·호스트 사칭 패킷을 실시간 감지해 세션 끊김 없이 즉시 무력화하도록 네트워크 보안 계층을 강화했습니다.</span>
+                </li>
+                <li data-cat="security">
+                  <span class="patch-tag tag-security" data-i18n="tagSecurity">보안</span>
+                  <span data-i18n="p751Item2">방장일 때 초면 입장자의 배틀넷 프로필 실재 여부를 착석 전에 비동기로 먼저 확인해 위조·유령 닉네임 입장을 사전 차단하며, 강퇴 직전 슬롯 세대와 실시간 점유자를 재확인해 찰나의 자리 교체 시 선량한 유저가 오강퇴되지 않도록 보호합니다.</span>
+                </li>
+                <li data-cat="new">
+                  <span class="patch-tag tag-new" data-i18n="tagNew">신규</span>
+                  <span data-i18n="p751Item3">타 대기실에서 나를 강퇴한 방장의 고유 식별 정보를 자동 기록하여 내 방 입장 시 자동으로 맞강퇴하는 『나를 강퇴한 방장 맞강퇴』 기능과 스위치를 추가했습니다. (화이트리스트 등록 대상은 항상 예외 보호)</span>
+                </li>
+                <li data-cat="eud">
+                  <span class="patch-tag tag-eud" data-i18n="tagEud">EUD</span>
+                  <span data-i18n="p751Item4">EUD 유즈맵 플레이 종료 시 스코어 스크린 및 리플레이 데이터를 정화·보존하고 날짜별 AutoSave 폴더에 자동 보관하는 『EUD 리플레이 자동 저장』 기능을 추가했습니다.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- v0.6.750 -->
+            <article id="ver-v0-6-750" class="patch-card" data-patch-ver="v0.6.750">
               <div class="patch-head">
                 <div class="patch-ver-group">
                   <span class="patch-ver">v0.6.750</span>
-                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
                 </div>
                 <time class="patch-date" datetime="2026-12-01">2026.12.01</time>
               </div>
@@ -1645,6 +1678,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./assets/js/main.js?v=0.6.750-1"></script>
+  <script src="./assets/js/main.js?v=0.6.751-1"></script>
 </body>
 </html>
