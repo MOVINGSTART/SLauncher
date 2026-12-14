@@ -3,27 +3,27 @@
     "minimumVersion":  "0.0.0",
     "force":  false,
     "tag_name":  "v0.6.753",
-    "pub_date":  "2026-12-14T13:40:01Z",
-    "notes":  "런처 초기 구동 오류 수정, 인게임 500명 프렌즈 브리지 즉시 연동 및 보호 모듈 안정화",
+    "pub_date":  "2026-12-14T14:26:10Z",
+    "notes":  "런처 초기 구동 오류 수정, 인게임 500명 프렌즈 브리지 및 비공개 방제 보존 안정화",
     "downloadUrl":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher_v0.6.753.zip",
-    "sha256":  "88d8eaeaa12b99d3431ea3c4b6716b8b9cf0785a3279359322199bb33e800adf",
+    "sha256":  "87624094f686cef21e69d8591206ff5e36119e64a82c74b8b771cec20a1219b7",
     "setup_file":  "SLauncher-0.6.753-win-setup.exe",
-    "setup_size":  91925423,
-    "setup_sha256":  "f86e90a6fbd641bbcd3bf816b97fdd1991014b84d8199cd139bffdcd2ca44f31",
+    "setup_size":  91934559,
+    "setup_sha256":  "41855694776424e1b7c204c9a7e3e43ca5b0e933484be03070822d969c4ac2fa",
     "setup_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher-0.6.753-win-setup.exe",
     "portable_file":  "SLauncher_v0.6.753.zip",
-    "portable_size":  91204911,
-    "portable_sha256":  "88d8eaeaa12b99d3431ea3c4b6716b8b9cf0785a3279359322199bb33e800adf",
+    "portable_size":  91214047,
+    "portable_sha256":  "87624094f686cef21e69d8591206ff5e36119e64a82c74b8b771cec20a1219b7",
     "portable_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher_v0.6.753.zip",
     "platforms":  {
                       "windows-x86_64":  {
                                              "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher_v0.6.753.zip",
-                                             "sha256":  "88d8eaeaa12b99d3431ea3c4b6716b8b9cf0785a3279359322199bb33e800adf",
+                                             "sha256":  "87624094f686cef21e69d8591206ff5e36119e64a82c74b8b771cec20a1219b7",
                                              "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher-0.6.753-win-setup.exe"
                                          },
                       "windows-x86":  {
                                           "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher_v0.6.753.zip",
-                                          "sha256":  "88d8eaeaa12b99d3431ea3c4b6716b8b9cf0785a3279359322199bb33e800adf",
+                                          "sha256":  "87624094f686cef21e69d8591206ff5e36119e64a82c74b8b771cec20a1219b7",
                                           "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher-0.6.753-win-setup.exe"
                                       }
                   }

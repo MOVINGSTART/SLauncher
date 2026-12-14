@@ -844,14 +844,14 @@
 
   var releaseState = {
     tag: "v0.6.753",
-    publishedAt: "2026-12-14T13:40:01Z",
+    publishedAt: "2026-12-14T14:26:10Z",
     setupName: "SLauncher-0.6.753-win-setup.exe",
     setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher-0.6.753-win-setup.exe",
-    setupBytes: 91925423,
-    setupSha256: "f86e90a6fbd641bbcd3bf816b97fdd1991014b84d8199cd139bffdcd2ca44f31",
+    setupBytes: 91934559,
+    setupSha256: "41855694776424e1b7c204c9a7e3e43ca5b0e933484be03070822d969c4ac2fa",
     zipName: "SLauncher_v0.6.753.zip",
     zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher_v0.6.753.zip",
-    zipBytes: 91204911,
+    zipBytes: 91214047,
     latestBody: "런처 초기 구동 오류 수정 및 보호 모듈 안정화",
     repoSlug: "MOVINGSTART/SLauncher"
   };
