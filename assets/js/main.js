@@ -83,6 +83,8 @@
       tagSecurity: "보안",
       tagCompat: "호환",
       tagEud: "EUD",
+      p753Summary: "런처 초기 구동 오류 수정 및 보호 모듈 안정화",
+      p753Item1: "런처 초기 구동 오류 수정 및 보호 모듈 안정화",
       p752Summary: "dll 파일 가상화 + Anti-Decompiler + 문자열 전수 암호화",
       p752Item1: "dll 파일 가상화 + Anti-Decompiler + 문자열 전수 암호화",
       p751Summary: "배틀넷 대기실·인게임 강제 추방 패킷 실시간 무력화, 초면 입장자 배틀넷 프로필 사전 검증, 나를 강퇴한 방장 자동 맞강퇴, 슬롯 교체 오강퇴 방지 안전장치 및 EUD 유즈맵 리플레이 자동 저장",
@@ -493,6 +495,8 @@
       tagSecurity: "Security",
       tagCompat: "Compat",
       tagEud: "EUD",
+      p753Summary: "Fixed launcher startup error and stabilized protection modules",
+      p753Item1: "Fixed launcher startup error and stabilized protection modules",
       p752Summary: "dll 파일 가상화 + Anti-Decompiler + 문자열 전수 암호화",
       p752Item1: "dll 파일 가상화 + Anti-Decompiler + 문자열 전수 암호화",
       p751Summary: "Real-Time Battle.net Lobby & In-Game Forced-Drop Neutralization, Pre-Seating Profile Verification, Automatic Host Counter-Kick, Slot-Swap Kick Safety Guard, and Automatic EUD Replay Saving",
@@ -839,16 +843,16 @@
   } catch (_) {}
 
   var releaseState = {
-    tag: "v0.6.752",
-    publishedAt: "2026-12-13T08:08:48Z",
-    setupName: "SLauncher-0.6.752-win-setup.exe",
-    setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.752/SLauncher-0.6.752-win-setup.exe",
-    setupBytes: 95580321,
-    setupSha256: "7f5a1e6c60750311798af6a6d8b2cfeb29f4b4105a7555c593d6e4a9a4bd9dba",
-    zipName: "SLauncher_v0.6.752.zip",
-    zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.752/SLauncher_v0.6.752.zip",
-    zipBytes: 94662689,
-    latestBody: "dll 파일 가상화 + Anti-Decompiler + 문자열 전수 암호화",
+    tag: "v0.6.753",
+    publishedAt: "2026-12-14T12:46:23Z",
+    setupName: "SLauncher-0.6.753-win-setup.exe",
+    setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher-0.6.753-win-setup.exe",
+    setupBytes: 95588283,
+    setupSha256: "343fa95c766e526534ce7d9758bd44a9a7946c8b89b6b4d85307c3286b3c7ad7",
+    zipName: "SLauncher_v0.6.753.zip",
+    zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher_v0.6.753.zip",
+    zipBytes: 94662971,
+    latestBody: "런처 초기 구동 오류 수정 및 보호 모듈 안정화",
     repoSlug: "MOVINGSTART/SLauncher"
   };
 
