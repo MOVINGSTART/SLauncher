@@ -83,6 +83,8 @@
       tagSecurity: "보안",
       tagCompat: "호환",
       tagEud: "EUD",
+      p757Summary: "초기 구동 및 실행 중 응답 없음(멈춤) 현상 해결, 프로세스 감시 비동기화 및 화면 초기화 자동 복구 강화",
+      p757Item1: "초기 구동 및 실행 중 응답 없음(멈춤) 현상 해결, 프로세스 감시 비동기화 및 화면 초기화 자동 복구 강화",
       p756Summary: "인게임 메시지(F12) 귓속말 닉네임 표기·발신자 매칭 및 /r 답장 오류 수정, 방 입장 지연 개선, 자동 업데이트 무결성 호환성 수정",
       p756Item1: "인게임 메시지(F12) 귓속말 닉네임 표기·발신자 매칭 및 /r 답장 오류 수정, 방 입장 지연 개선, 자동 업데이트 무결성 호환성 수정",
       p753Summary: "런처 초기 구동 오류 수정 및 보호 모듈 안정화",
@@ -497,6 +499,8 @@
       tagSecurity: "Security",
       tagCompat: "Compat",
       tagEud: "EUD",
+      p757Summary: "Fixed startup and runtime Not Responding freezes, offloaded process monitoring off the UI thread, and added automatic WebView lock recovery",
+      p757Item1: "Fixed startup and runtime Not Responding freezes, offloaded process monitoring off the UI thread, and added automatic WebView lock recovery",
       p756Summary: "Fixed in-game message log (F12) whisper display, sender matching & /r reply, reduced room-entry delay, and fixed auto-update integrity compatibility",
       p756Item1: "Fixed in-game message log (F12) whisper display, sender matching & /r reply, reduced room-entry delay, and fixed auto-update integrity compatibility",
       p753Summary: "Fixed launcher startup error and stabilized protection modules",
@@ -847,16 +851,16 @@
   } catch (_) {}
 
   var releaseState = {
-    tag: "v0.6.756",
-    publishedAt: "2026-12-16T01:54:35Z",
-    setupName: "SLauncher-0.6.756-win-setup.exe",
-    setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.756/SLauncher-0.6.756-win-setup.exe",
-    setupBytes: 82943441,
-    setupSha256: "f1fc8f5a77a8e60f398569401f45c0535668aa7c2afb0209a764e1bf5c9e03f7",
-    zipName: "SLauncher_v0.6.756.zip",
-    zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.756/SLauncher_v0.6.756.zip",
-    zipBytes: 82216785,
-    latestBody: "인게임 메시지(F12) 귓속말 닉네임 표기·발신자 매칭 및 /r 답장 오류 수정, 방 입장 지연 개선, 자동 업데이트 무결성 호환성 수정",
+    tag: "v0.6.757",
+    publishedAt: "2026-12-16T03:12:50Z",
+    setupName: "SLauncher-0.6.757-win-setup.exe",
+    setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.757/SLauncher-0.6.757-win-setup.exe",
+    setupBytes: 82944717,
+    setupSha256: "da50c345436d212c4ae2d3b307f390fbdad379317a8895bfff04791c7ee317bc",
+    zipName: "SLauncher_v0.6.757.zip",
+    zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.757/SLauncher_v0.6.757.zip",
+    zipBytes: 82236493,
+    latestBody: "초기 구동 및 실행 중 응답 없음(멈춤) 현상 해결, 프로세스 감시 비동기화 및 화면 초기화 자동 복구 강화",
     repoSlug: "MOVINGSTART/SLauncher"
   };
 
