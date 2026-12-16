@@ -10,7 +10,7 @@
   <meta property="og:description" content="StarCraft: Remastered 통합 런처 SLauncher의 전체 버전별 업데이트 기록" />
   <meta property="og:image" content="./assets/img/logo.png" />
   <link rel="icon" href="./favicon.ico" />
-  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.753-3" />
+  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.754-1" />
 </head>
 <body id="top" class="changelog-page">
   <div class="starfield" aria-hidden="true"></div>
@@ -103,7 +103,7 @@
             <div class="hero-pill cl-pill">
               <span data-i18n="clPillLabel">Release History</span>
               <span class="dot">·</span>
-              <span id="hero-version">v0.6.753</span>
+              <span id="hero-version">v0.6.754</span>
             </div>
             <h1 class="cl-title" data-i18n="patchTitle">패치 내역</h1>
             <p class="cl-subtitle" data-i18n="patchSub">
@@ -114,11 +114,11 @@
           <div class="cl-stat-cards">
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatLatest">현재 최신 버전</span>
-              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.753</strong>
+              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.754</strong>
             </div>
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatTotal">누적 릴리스 기록</span>
-              <strong id="cl-total-count" class="cl-stat-val">52</strong>
+              <strong id="cl-total-count" class="cl-stat-val">53</strong>
             </div>
           </div>
         </div>
@@ -164,9 +164,13 @@
           <div class="cl-sidebar-box">
             <div class="cl-sidebar-title" data-i18n="clSidebarTitle">버전 바로가기</div>
             <nav id="cl-version-nav" class="cl-version-nav">
-              <a href="#ver-v0-6-753" class="cl-ver-link active" data-target-ver="v0.6.753">
-                <span class="cl-ver-name">v0.6.753</span>
+              <a href="#ver-v0-6-754" class="cl-ver-link active" data-target-ver="v0.6.754">
+                <span class="cl-ver-name">v0.6.754</span>
                 <span class="cl-ver-dot-latest">NEW</span>
+              </a>
+              <a href="#ver-v0-6-753" class="cl-ver-link" data-target-ver="v0.6.753">
+                <span class="cl-ver-name">v0.6.753</span>
+                <span class="cl-ver-mini-date">12.14</span>
               </a>
               <a href="#ver-v0-6-752" class="cl-ver-link" data-target-ver="v0.6.752">
                 <span class="cl-ver-name">v0.6.752</span>
@@ -375,13 +379,13 @@
             </nav>
 
             <div class="cl-sidebar-cta">
-              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher-0.6.753-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
+              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.754/SLauncher-0.6.754-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                   <polyline points="7 10 12 15 17 10"/>
                   <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                <span id="btn-download-label">v0.6.753 다운로드</span>
+                <span id="btn-download-label">v0.6.754 다운로드</span>
               </a>
             </div>
           </div>
@@ -397,12 +401,29 @@
           </div>
 
           <div class="patch-timeline cl-rail-timeline">
-            <!-- v0.6.753 (Latest) -->
-            <article id="ver-v0-6-753" class="patch-card patch-card-latest" data-patch-ver="v0.6.753">
+            <!-- v0.6.754 (Latest) -->
+            <article id="ver-v0-6-754" class="patch-card patch-card-latest" data-patch-ver="v0.6.754">
+              <div class="patch-head">
+                <div class="patch-ver-group">
+                  <span class="patch-ver">v0.6.754</span>
+                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
+                </div>
+                <time class="patch-date" datetime="2026-12-16">2026.12.16</time>
+              </div>
+              <p class="patch-summary" data-i18n="p754Summary">인게임 메시지(F12) 귓속말 닉네임 표기·발신자 매칭 및 /r 답장 오류 수정, 방 입장 지연 개선, 자동 업데이트 무결성 호환성 수정</p>
+              <ul class="patch-list">
+                <li data-cat="fix">
+                  <span class="patch-tag tag-fix" data-i18n="tagFix">수정</span>
+                  <span data-i18n="p754Item1">인게임 메시지(F12) 귓속말 닉네임 표기·발신자 매칭 및 /r 답장 오류 수정, 방 입장 지연 개선, 자동 업데이트 무결성 호환성 수정</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- v0.6.753 -->
+            <article id="ver-v0-6-753" class="patch-card" data-patch-ver="v0.6.753">
               <div class="patch-head">
                 <div class="patch-ver-group">
                   <span class="patch-ver">v0.6.753</span>
-                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
                 </div>
                 <time class="patch-date" datetime="2026-12-14">2026.12.14</time>
               </div>
@@ -1712,6 +1733,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./assets/js/main.js?v=0.6.753-3"></script>
+  <script src="./assets/js/main.js?v=0.6.754-1"></script>
 </body>
 </html>

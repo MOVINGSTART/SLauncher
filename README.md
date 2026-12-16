@@ -3,8 +3,8 @@
 스타크래프트 리마스터 (StarCraft: Remastered)
 
 - **공식 홈페이지**: https://movingstart.github.io/SLauncher/
-- **최신 다운로드 (`v0.6.753`)**: [설치 파일 (.exe)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher-0.6.753-win-setup.exe) · [무설치 포터블 (.zip)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.753/SLauncher_v0.6.753.zip) · [전체 패치 내역](https://movingstart.github.io/SLauncher/changelog.html)
-- **최신 업데이트 (`v0.6.753`)**: `런처 초기 구동 오류 수정 및 보호 모듈 안정화`
+- **최신 다운로드 (`v0.6.754`)**: [설치 파일 (.exe)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.754/SLauncher-0.6.754-win-setup.exe) · [무설치 포터블 (.zip)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.754/SLauncher_v0.6.754.zip) · [전체 패치 내역](https://movingstart.github.io/SLauncher/changelog.html)
+- **최신 업데이트 (`v0.6.754`)**: `인게임 메시지(F12) 귓속말 닉네임 표기·발신자 매칭 및 /r 답장 오류 수정, 방 입장 지연 개선, 자동 업데이트 무결성 호환성 수정`
 
 ---
 
