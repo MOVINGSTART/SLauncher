@@ -83,8 +83,8 @@
       tagSecurity: "보안",
       tagCompat: "호환",
       tagEud: "EUD",
-      p758Summary: "게임 진행 중 백그라운드 스레드 스택 누수로 인한 비정상 종료 해결, 상단 상태 문구·Ctrl+H 단축키·시스템 트레이 상시 유지 및 자동 복구 강화, 채널 입퇴장 알림 정확도 개선",
-      p758Item1: "게임 진행 중 백그라운드 스레드 스택 누수로 인한 비정상 종료 해결, 상단 상태 문구·Ctrl+H 단축키·시스템 트레이 상시 유지 및 자동 복구 강화, 채널 입퇴장 알림 정확도 개선",
+      p759Summary: "게임 진행 중 백그라운드 스레드 스택 누수로 인한 비정상 종료 해결, 상단 상태 문구·Ctrl+H 단축키·시스템 트레이 상시 유지 및 자동 복구 강화, 일반 사용자 환경 자동 업데이트 시 구버전 데몬·런타임 자동 교체 및 권한 폴백 보강",
+      p759Item1: "게임 진행 중 백그라운드 스레드 스택 누수로 인한 비정상 종료 해결, 상단 상태 문구·Ctrl+H 단축키·시스템 트레이 상시 유지 및 자동 복구 강화, 일반 사용자 환경 자동 업데이트 시 구버전 데몬·런타임 자동 교체 및 권한 폴백 보강",
       p757Summary: "초기 구동 및 실행 중 응답 없음(멈춤) 현상 해결, 프로세스 감시 비동기화 및 화면 초기화 자동 복구 강화",
       p757Item1: "초기 구동 및 실행 중 응답 없음(멈춤) 현상 해결, 프로세스 감시 비동기화 및 화면 초기화 자동 복구 강화",
       p756Summary: "인게임 메시지(F12) 귓속말 닉네임 표기·발신자 매칭 및 /r 답장 오류 수정, 방 입장 지연 개선, 자동 업데이트 무결성 호환성 수정",
@@ -501,8 +501,8 @@
       tagSecurity: "Security",
       tagCompat: "Compat",
       tagEud: "EUD",
-      p758Summary: "Fixed mid-game background thread stack exhaustion crashes, hardened top status overlay, Ctrl+H hotkey, and system tray persistence with automatic recovery, and improved channel join/leave notification accuracy",
-      p758Item1: "Fixed mid-game background thread stack exhaustion crashes, hardened top status overlay, Ctrl+H hotkey, and system tray persistence with automatic recovery, and improved channel join/leave notification accuracy",
+      p759Summary: "Fixed mid-game background thread stack exhaustion crashes, hardened top status overlay, Ctrl+H hotkey, and system tray persistence with automatic recovery, and ensured automatic stale daemon/runtime replacement and non-admin folder fallback on end-user PCs",
+      p759Item1: "Fixed mid-game background thread stack exhaustion crashes, hardened top status overlay, Ctrl+H hotkey, and system tray persistence with automatic recovery, and ensured automatic stale daemon/runtime replacement and non-admin folder fallback on end-user PCs",
       p757Summary: "Fixed startup and runtime Not Responding freezes, offloaded process monitoring off the UI thread, and added automatic WebView lock recovery",
       p757Item1: "Fixed startup and runtime Not Responding freezes, offloaded process monitoring off the UI thread, and added automatic WebView lock recovery",
       p756Summary: "Fixed in-game message log (F12) whisper display, sender matching & /r reply, reduced room-entry delay, and fixed auto-update integrity compatibility",
@@ -855,16 +855,16 @@
   } catch (_) {}
 
   var releaseState = {
-    tag: "v0.6.758",
-    publishedAt: "2026-12-17T12:47:56Z",
-    setupName: "SLauncher-0.6.758-win-setup.exe",
-    setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.758/SLauncher-0.6.758-win-setup.exe",
-    setupBytes: 83255234,
-    setupSha256: "7e7f3f034482eb4f9c3726f3f9f116c0039e1947daf378ec55028a456a0a4ca9",
-    zipName: "SLauncher_v0.6.758.zip",
-    zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.758/SLauncher_v0.6.758.zip",
-    zipBytes: 82531138,
-    latestBody: "게임 진행 중 백그라운드 스레드 스택 누수로 인한 비정상 종료 해결, 상단 상태 문구·Ctrl+H 단축키·시스템 트레이 상시 유지 및 자동 복구 강화, 채널 입퇴장 알림 정확도 개선",
+    tag: "v0.6.759",
+    publishedAt: "2026-12-17T13:18:35Z",
+    setupName: "SLauncher-0.6.759-win-setup.exe",
+    setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.759/SLauncher-0.6.759-win-setup.exe",
+    setupBytes: 83360366,
+    setupSha256: "ee9f180fb4dc7d9fd4362b7f3a19211946da0632260a113858baa389071e8a2d",
+    zipName: "SLauncher_v0.6.759.zip",
+    zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.759/SLauncher_v0.6.759.zip",
+    zipBytes: 82618350,
+    latestBody: "게임 진행 중 백그라운드 스레드 스택 누수로 인한 비정상 종료 해결, 상단 상태 문구·Ctrl+H 단축키·시스템 트레이 상시 유지 및 자동 복구 강화, 일반 사용자 환경 자동 업데이트 시 구버전 데몬·런타임 자동 교체 및 권한 폴백 보강",
     repoSlug: "MOVINGSTART/SLauncher"
   };
 
