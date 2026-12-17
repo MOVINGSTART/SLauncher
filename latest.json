@@ -1,30 +1,30 @@
 {
-    "version": "0.6.757",
-    "minimumVersion": "0.0.0",
-    "force": false,
-    "tag_name": "v0.6.757",
-    "pub_date": "2026-12-16T03:12:50Z",
-    "notes": "초기 구동 및 실행 중 응답 없음(멈춤) 현상 해결, 프로세스 감시 비동기화 및 화면 초기화 자동 복구 강화",
-    "downloadUrl": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.757/SLauncher_v0.6.757.zip",
-    "sha256": "7f9f2f189051dddf91e756cf4985ecbcb74ba3fbf1ec6ed184ba50dbfba1ae3a",
-    "setup_file": "SLauncher-0.6.757-win-setup.exe",
-    "setup_size": 82944717,
-    "setup_sha256": "da50c345436d212c4ae2d3b307f390fbdad379317a8895bfff04791c7ee317bc",
-    "setup_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.757/SLauncher-0.6.757-win-setup.exe",
-    "portable_file": "SLauncher_v0.6.757.zip",
-    "portable_size": 82236493,
-    "portable_sha256": "7f9f2f189051dddf91e756cf4985ecbcb74ba3fbf1ec6ed184ba50dbfba1ae3a",
-    "portable_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.757/SLauncher_v0.6.757.zip",
-    "platforms": {
-        "windows-x86_64": {
-            "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.757/SLauncher_v0.6.757.zip",
-            "sha256": "7f9f2f189051dddf91e756cf4985ecbcb74ba3fbf1ec6ed184ba50dbfba1ae3a",
-            "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.757/SLauncher-0.6.757-win-setup.exe"
-        },
-        "windows-x86": {
-            "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.757/SLauncher_v0.6.757.zip",
-            "sha256": "7f9f2f189051dddf91e756cf4985ecbcb74ba3fbf1ec6ed184ba50dbfba1ae3a",
-            "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.757/SLauncher-0.6.757-win-setup.exe"
-        }
-    }
+    "version":  "0.6.758",
+    "minimumVersion":  "0.0.0",
+    "force":  false,
+    "tag_name":  "v0.6.758",
+    "pub_date":  "2026-12-17T12:47:56Z",
+    "notes":  "게임 진행 중 백그라운드 스레드 스택 누수로 인한 비정상 종료 해결, 상단 상태 문구·Ctrl+H 단축키·시스템 트레이 상시 유지 및 자동 복구 강화, 채널 입퇴장 알림 정확도 개선",
+    "downloadUrl":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.758/SLauncher_v0.6.758.zip",
+    "sha256":  "75c83e7da77648ecc1b529f3ce6ba9f91d942237dc8f6987a9c9e1ffb3a83266",
+    "setup_file":  "SLauncher-0.6.758-win-setup.exe",
+    "setup_size":  83255234,
+    "setup_sha256":  "7e7f3f034482eb4f9c3726f3f9f116c0039e1947daf378ec55028a456a0a4ca9",
+    "setup_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.758/SLauncher-0.6.758-win-setup.exe",
+    "portable_file":  "SLauncher_v0.6.758.zip",
+    "portable_size":  82531138,
+    "portable_sha256":  "75c83e7da77648ecc1b529f3ce6ba9f91d942237dc8f6987a9c9e1ffb3a83266",
+    "portable_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.758/SLauncher_v0.6.758.zip",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.758/SLauncher_v0.6.758.zip",
+                                             "sha256":  "75c83e7da77648ecc1b529f3ce6ba9f91d942237dc8f6987a9c9e1ffb3a83266",
+                                             "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.758/SLauncher-0.6.758-win-setup.exe"
+                                         },
+                      "windows-x86":  {
+                                          "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.758/SLauncher_v0.6.758.zip",
+                                          "sha256":  "75c83e7da77648ecc1b529f3ce6ba9f91d942237dc8f6987a9c9e1ffb3a83266",
+                                          "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.758/SLauncher-0.6.758-win-setup.exe"
+                                      }
+                  }
 }
