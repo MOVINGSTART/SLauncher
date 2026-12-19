@@ -3,8 +3,8 @@
 스타크래프트 리마스터 (StarCraft: Remastered)
 
 - **공식 홈페이지**: https://movingstart.github.io/SLauncher/
-- **최신 다운로드 (`v0.6.761`)**: [설치 파일 (.exe)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.761/SLauncher-0.6.761-win-setup.exe) · [무설치 포터블 (.zip)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.761/SLauncher_v0.6.761.zip) · [전체 패치 내역](https://movingstart.github.io/SLauncher/changelog.html)
-- **최신 업데이트 (`v0.6.761`)**: `게임 실행 및 초기 모듈 언팩 구간 응답 없음(멈춤) 현상 원천 차단, 비동기 프로세스 구동 및 백그라운드 연동 응답성 최적화`
+- **최신 다운로드 (`v0.6.762`)**: [설치 파일 (.exe)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.762/SLauncher-0.6.762-win-setup.exe) · [무설치 포터블 (.zip)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.762/SLauncher_v0.6.762.zip) · [전체 패치 내역](https://movingstart.github.io/SLauncher/changelog.html)
+- **최신 업데이트 (`v0.6.762`)**: `인게임 렌더링 프레임 드랍 및 백그라운드 스레드 CPU 점유율 대폭 최적화, 초기 실행·언팩 무응답 방지 안정성 유지`
 
 ---
 
