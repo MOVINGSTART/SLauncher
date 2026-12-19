@@ -1,30 +1,30 @@
 {
-  "version": "0.6.762",
+  "version": "0.6.763",
   "minimumVersion": "0.0.0",
   "force": false,
-  "tag_name": "v0.6.762",
-  "pub_date": "2026-12-19T14:52:14Z",
-  "notes": "인게임 렌더링 프레임 드랍 및 백그라운드 스레드 CPU 점유율 대폭 최적화, 초기 실행·언팩·배틀넷 진입 무응답 방지 안정성 강화",
-  "downloadUrl": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.762/SLauncher_v0.6.762.zip",
-  "sha256": "af71e95b0defd2612e3b5fe4f13d2ae1ead189404b686e30a01a820710c57b58",
-  "setup_file": "SLauncher-0.6.762-win-setup.exe",
-  "setup_size": 82996192,
-  "setup_sha256": "447d49f4970b32375f14acce3f8147dab4df8d10edcf6c56fbf2e78b12799503",
-  "setup_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.762/SLauncher-0.6.762-win-setup.exe",
-  "portable_file": "SLauncher_v0.6.762.zip",
-  "portable_size": 82260320,
-  "portable_sha256": "af71e95b0defd2612e3b5fe4f13d2ae1ead189404b686e30a01a820710c57b58",
-  "portable_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.762/SLauncher_v0.6.762.zip",
+  "tag_name": "v0.6.763",
+  "pub_date": "2026-12-19T16:49:30Z",
+  "notes": "멀티플레이 방 진입 및 게임 시작 후 응답 없음(멈춤) 현상 해결, 초기 모듈 선행 초기화 안정화",
+  "downloadUrl": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher_v0.6.763.zip",
+  "sha256": "1a4da2a6661e8b7010d8a6539322beb2257c6708e30138eecff5c42be0f505de",
+  "setup_file": "SLauncher-0.6.763-win-setup.exe",
+  "setup_size": 83061920,
+  "setup_sha256": "9a547a8074357bbce442a626eb42f0fb0d6188827f80462300cf0edf342fd7e1",
+  "setup_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher-0.6.763-win-setup.exe",
+  "portable_file": "SLauncher_v0.6.763.zip",
+  "portable_size": 82328608,
+  "portable_sha256": "1a4da2a6661e8b7010d8a6539322beb2257c6708e30138eecff5c42be0f505de",
+  "portable_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher_v0.6.763.zip",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.762/SLauncher_v0.6.762.zip",
-      "sha256": "af71e95b0defd2612e3b5fe4f13d2ae1ead189404b686e30a01a820710c57b58",
-      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.762/SLauncher-0.6.762-win-setup.exe"
+      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher_v0.6.763.zip",
+      "sha256": "1a4da2a6661e8b7010d8a6539322beb2257c6708e30138eecff5c42be0f505de",
+      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher-0.6.763-win-setup.exe"
     },
     "windows-x86": {
-      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.762/SLauncher_v0.6.762.zip",
-      "sha256": "af71e95b0defd2612e3b5fe4f13d2ae1ead189404b686e30a01a820710c57b58",
-      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.762/SLauncher-0.6.762-win-setup.exe"
+      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher_v0.6.763.zip",
+      "sha256": "1a4da2a6661e8b7010d8a6539322beb2257c6708e30138eecff5c42be0f505de",
+      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher-0.6.763-win-setup.exe"
     }
   }
 }
