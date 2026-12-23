@@ -1,30 +1,30 @@
 {
-  "version": "0.6.763",
+  "version": "0.6.764",
   "minimumVersion": "0.0.0",
   "force": false,
-  "tag_name": "v0.6.763",
-  "pub_date": "2026-12-19T16:49:30Z",
-  "notes": "멀티플레이 방 진입 및 게임 시작 후 응답 없음(멈춤) 현상 해결, 초기 모듈 선행 초기화 안정화",
-  "downloadUrl": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher_v0.6.763.zip",
-  "sha256": "1a4da2a6661e8b7010d8a6539322beb2257c6708e30138eecff5c42be0f505de",
-  "setup_file": "SLauncher-0.6.763-win-setup.exe",
-  "setup_size": 83061920,
-  "setup_sha256": "9a547a8074357bbce442a626eb42f0fb0d6188827f80462300cf0edf342fd7e1",
-  "setup_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher-0.6.763-win-setup.exe",
-  "portable_file": "SLauncher_v0.6.763.zip",
-  "portable_size": 82328608,
-  "portable_sha256": "1a4da2a6661e8b7010d8a6539322beb2257c6708e30138eecff5c42be0f505de",
-  "portable_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher_v0.6.763.zip",
+  "tag_name": "v0.6.764",
+  "pub_date": "2026-12-23T09:15:20Z",
+  "notes": "닉네임 위변조·중복 슬롯 자동 방어 강화 및 공유 차단 DB·전용 대기실 통제 추가",
+  "downloadUrl": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
+  "sha256": "5f9b431b0040ea7261e9fc35a249f5f92dbe2c110d9924afb21a334152185ef8",
+  "setup_file": "SLauncher-0.6.764-win-setup.exe",
+  "setup_size": 83634405,
+  "setup_sha256": "0b7f0669ef22c406ac05fd7f7b60635e756e0f8f38000024696af4e8c060fabf",
+  "setup_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher-0.6.764-win-setup.exe",
+  "portable_file": "SLauncher_v0.6.764.zip",
+  "portable_size": 82905701,
+  "portable_sha256": "5f9b431b0040ea7261e9fc35a249f5f92dbe2c110d9924afb21a334152185ef8",
+  "portable_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher_v0.6.763.zip",
-      "sha256": "1a4da2a6661e8b7010d8a6539322beb2257c6708e30138eecff5c42be0f505de",
-      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher-0.6.763-win-setup.exe"
+      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
+      "sha256": "5f9b431b0040ea7261e9fc35a249f5f92dbe2c110d9924afb21a334152185ef8",
+      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher-0.6.764-win-setup.exe"
     },
     "windows-x86": {
-      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher_v0.6.763.zip",
-      "sha256": "1a4da2a6661e8b7010d8a6539322beb2257c6708e30138eecff5c42be0f505de",
-      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher-0.6.763-win-setup.exe"
+      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
+      "sha256": "5f9b431b0040ea7261e9fc35a249f5f92dbe2c110d9924afb21a334152185ef8",
+      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher-0.6.764-win-setup.exe"
     }
   }
 }

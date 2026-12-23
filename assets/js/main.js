@@ -83,8 +83,8 @@
       tagSecurity: "보안",
       tagCompat: "호환",
       tagEud: "EUD",
-      p763Summary: "멀티플레이 방 진입 및 게임 시작 후 응답 없음(멈춤) 현상 해결, 초기 모듈 선행 초기화 안정화",
-      p763Item1: "멀티플레이 방 진입 및 게임 시작 후 응답 없음(멈춤) 현상 해결, 초기 모듈 선행 초기화 안정화",
+      p764Summary: "닉네임 위변조·중복 슬롯 자동 방어 강화 및 공유 차단 DB·전용 대기실 통제 추가",
+      p764Item1: "닉네임 위변조·중복 슬롯 자동 방어 강화 및 공유 차단 DB·전용 대기실 통제 추가",
       p757Summary: "초기 구동 및 실행 중 응답 없음(멈춤) 현상 해결, 프로세스 감시 비동기화 및 화면 초기화 자동 복구 강화",
       p757Item1: "초기 구동 및 실행 중 응답 없음(멈춤) 현상 해결, 프로세스 감시 비동기화 및 화면 초기화 자동 복구 강화",
       p756Summary: "인게임 메시지(F12) 귓속말 닉네임 표기·발신자 매칭 및 /r 답장 오류 수정, 방 입장 지연 개선, 자동 업데이트 무결성 호환성 수정",
@@ -501,8 +501,8 @@
       tagSecurity: "Security",
       tagCompat: "Compat",
       tagEud: "EUD",
-      p763Summary: "Resolved unresponsive freeze after entering multiplayer rooms and starting games, and stabilized early module pre-initialization",
-      p763Item1: "Resolved unresponsive freeze after entering multiplayer rooms and starting games, and stabilized early module pre-initialization",
+      p764Summary: "Enhanced automatic defense against nickname spoofing and duplicate slots, with shared ban database and dedicated lobby access control",
+      p764Item1: "Enhanced automatic defense against nickname spoofing and duplicate slots, with shared ban database and dedicated lobby access control",
       p757Summary: "Fixed startup and runtime Not Responding freezes, offloaded process monitoring off the UI thread, and added automatic WebView lock recovery",
       p757Item1: "Fixed startup and runtime Not Responding freezes, offloaded process monitoring off the UI thread, and added automatic WebView lock recovery",
       p756Summary: "Fixed in-game message log (F12) whisper display, sender matching & /r reply, reduced room-entry delay, and fixed auto-update integrity compatibility",
@@ -855,16 +855,16 @@
   } catch (_) {}
 
   var releaseState = {
-    tag: "v0.6.763",
-    publishedAt: "2026-12-19T16:49:30Z",
-    setupName: "SLauncher-0.6.763-win-setup.exe",
-    setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher-0.6.763-win-setup.exe",
-    setupBytes: 83061920,
-    setupSha256: "9a547a8074357bbce442a626eb42f0fb0d6188827f80462300cf0edf342fd7e1",
-    zipName: "SLauncher_v0.6.763.zip",
-    zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.763/SLauncher_v0.6.763.zip",
-    zipBytes: 82328608,
-    latestBody: "게임 진행 중 백그라운드 스레드 스택 누수로 인한 비정상 종료 해결, 상단 상태 문구·Ctrl+H 단축키·시스템 트레이 상시 유지 및 자동 복구 강화, 일반 사용자 환경 자동 업데이트 시 구버전 데몬·런타임 자동 교체 및 권한 폴백 보강",
+    tag: "v0.6.764",
+    publishedAt: "2026-12-23T09:15:20Z",
+    setupName: "SLauncher-0.6.764-win-setup.exe",
+    setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher-0.6.764-win-setup.exe",
+    setupBytes: 83634405,
+    setupSha256: "0b7f0669ef22c406ac05fd7f7b60635e756e0f8f38000024696af4e8c060fabf",
+    zipName: "SLauncher_v0.6.764.zip",
+    zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
+    zipBytes: 82905701,
+    latestBody: "닉네임 위변조·중복 슬롯 자동 방어 강화 및 공유 차단 DB·전용 대기실 통제 추가",
     repoSlug: "MOVINGSTART/SLauncher"
   };
 
