@@ -3,27 +3,27 @@
   "minimumVersion": "0.0.0",
   "force": false,
   "tag_name": "v0.6.764",
-  "pub_date": "2026-12-23T13:55:32Z",
+  "pub_date": "2026-12-23T15:41:49Z",
   "notes": "닉네임 위변조·중복 슬롯 자동 방어 강화 및 공유 차단 DB·전용 대기실 통제 추가",
   "downloadUrl": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
-  "sha256": "fe51bc208cbbf5a0af13665f406e33bf8b0efbd692d1cb709a4226835b220a98",
+  "sha256": "031cf3d02ff323d510e97a5d0c501e24ebfa8a53328e2314c29924fe4d19b8b6",
   "setup_file": "SLauncher-0.6.764-win-setup.exe",
-  "setup_size": 83667504,
-  "setup_sha256": "3eca4d69f73271e257af5292254b0f5eb3e23876d1ad66c3e65e4f2a3ffd9a4b",
+  "setup_size": 83703530,
+  "setup_sha256": "64b5e204886e3358d507492e85d007fb4de63833cd7d85b25f4f06f69c52533a",
   "setup_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher-0.6.764-win-setup.exe",
   "portable_file": "SLauncher_v0.6.764.zip",
-  "portable_size": 82938800,
-  "portable_sha256": "fe51bc208cbbf5a0af13665f406e33bf8b0efbd692d1cb709a4226835b220a98",
+  "portable_size": 82974826,
+  "portable_sha256": "031cf3d02ff323d510e97a5d0c501e24ebfa8a53328e2314c29924fe4d19b8b6",
   "portable_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
   "platforms": {
     "windows-x86_64": {
       "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
-      "sha256": "fe51bc208cbbf5a0af13665f406e33bf8b0efbd692d1cb709a4226835b220a98",
+      "sha256": "031cf3d02ff323d510e97a5d0c501e24ebfa8a53328e2314c29924fe4d19b8b6",
       "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher-0.6.764-win-setup.exe"
     },
     "windows-x86": {
       "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
-      "sha256": "fe51bc208cbbf5a0af13665f406e33bf8b0efbd692d1cb709a4226835b220a98",
+      "sha256": "031cf3d02ff323d510e97a5d0c501e24ebfa8a53328e2314c29924fe4d19b8b6",
       "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher-0.6.764-win-setup.exe"
     }
   }

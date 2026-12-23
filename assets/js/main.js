@@ -856,14 +856,14 @@
 
   var releaseState = {
     tag: "v0.6.764",
-    publishedAt: "2026-12-23T13:55:32Z",
+    publishedAt: "2026-12-23T15:41:49Z",
     setupName: "SLauncher-0.6.764-win-setup.exe",
     setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher-0.6.764-win-setup.exe",
-    setupBytes: 83667504,
-    setupSha256: "3eca4d69f73271e257af5292254b0f5eb3e23876d1ad66c3e65e4f2a3ffd9a4b",
+    setupBytes: 83703530,
+    setupSha256: "64b5e204886e3358d507492e85d007fb4de63833cd7d85b25f4f06f69c52533a",
     zipName: "SLauncher_v0.6.764.zip",
     zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
-    zipBytes: 82938800,
+    zipBytes: 82974826,
     latestBody: "닉네임 위변조·중복 슬롯 자동 방어 강화 및 공유 차단 DB·전용 대기실 통제 추가",
     repoSlug: "MOVINGSTART/SLauncher"
   };
