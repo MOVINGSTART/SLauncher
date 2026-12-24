@@ -682,19 +682,24 @@ body {
   border: 1px solid rgba(34, 197, 94, 0.3);
 }
 
-.tag-imp {
+.tag-imp,
+.tag-improve,
+.tag-perf,
+.tag-compat {
   color: #93c5fd;
   background: rgba(59, 130, 246, 0.15);
   border: 1px solid rgba(59, 130, 246, 0.3);
 }
 
-.tag-fix {
+.tag-fix,
+.tag-hotfix {
   color: #fcd34d;
   background: rgba(245, 158, 11, 0.15);
   border: 1px solid rgba(245, 158, 11, 0.32);
 }
 
-.tag-sec {
+.tag-sec,
+.tag-security {
   color: #d8b4fe;
   background: rgba(168, 85, 247, 0.15);
   border: 1px solid rgba(168, 85, 247, 0.32);
