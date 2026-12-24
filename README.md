@@ -3,8 +3,8 @@
 스타크래프트 리마스터 (StarCraft: Remastered)
 
 - **공식 홈페이지**: https://movingstart.github.io/SLauncher/
-- **최신 다운로드 (`v0.6.764`)**: [설치 파일 (.exe)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher-0.6.764-win-setup.exe) · [무설치 포터블 (.zip)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip) · [전체 패치 내역](https://movingstart.github.io/SLauncher/changelog.html)
-- **최신 업데이트 (`v0.6.764`)**: `닉네임 위변조·중복 슬롯 자동 방어 강화 및 공유 차단 DB·전용 대기실 통제 추가`
+- **최신 다운로드 (`v0.6.765`)**: [설치 파일 (.exe)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher-0.6.765-win-setup.exe) · [무설치 포터블 (.zip)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher_v0.6.765.zip) · [전체 패치 내역](https://movingstart.github.io/SLauncher/changelog.html)
+- **최신 업데이트 (`v0.6.765`)**: `인게임 프레임 유지력·백그라운드 CPU 점유율 대폭 최적화 및 대기실·참가 화면 맵 파일명 표시 안정화`
 
 ---
 

@@ -83,8 +83,8 @@
       tagSecurity: "보안",
       tagCompat: "호환",
       tagEud: "EUD",
-      p764Summary: "닉네임 위변조·중복 슬롯 자동 방어 강화 및 공유 차단 DB·전용 대기실 통제 추가",
-      p764Item1: "닉네임 위변조·중복 슬롯 자동 방어 강화 및 공유 차단 DB·전용 대기실 통제 추가",
+      p765Summary: "인게임 프레임 유지력·백그라운드 CPU 점유율 대폭 최적화 및 대기실·참가 화면 맵 파일명 표시 안정화",
+      p765Item1: "인게임 프레임 유지력·백그라운드 CPU 점유율 대폭 최적화 및 대기실·참가 화면 맵 파일명 표시 안정화",
       p757Summary: "초기 구동 및 실행 중 응답 없음(멈춤) 현상 해결, 프로세스 감시 비동기화 및 화면 초기화 자동 복구 강화",
       p757Item1: "초기 구동 및 실행 중 응답 없음(멈춤) 현상 해결, 프로세스 감시 비동기화 및 화면 초기화 자동 복구 강화",
       p756Summary: "인게임 메시지(F12) 귓속말 닉네임 표기·발신자 매칭 및 /r 답장 오류 수정, 방 입장 지연 개선, 자동 업데이트 무결성 호환성 수정",
@@ -501,8 +501,8 @@
       tagSecurity: "Security",
       tagCompat: "Compat",
       tagEud: "EUD",
-      p764Summary: "Enhanced automatic defense against nickname spoofing and duplicate slots, with shared ban database and dedicated lobby access control",
-      p764Item1: "Enhanced automatic defense against nickname spoofing and duplicate slots, with shared ban database and dedicated lobby access control",
+      p765Summary: "Major optimization of in-game frame stability and background CPU usage, with improved map filename display in lobby and join screens",
+      p765Item1: "Major optimization of in-game frame stability and background CPU usage, with improved map filename display in lobby and join screens",
       p757Summary: "Fixed startup and runtime Not Responding freezes, offloaded process monitoring off the UI thread, and added automatic WebView lock recovery",
       p757Item1: "Fixed startup and runtime Not Responding freezes, offloaded process monitoring off the UI thread, and added automatic WebView lock recovery",
       p756Summary: "Fixed in-game message log (F12) whisper display, sender matching & /r reply, reduced room-entry delay, and fixed auto-update integrity compatibility",
@@ -855,16 +855,16 @@
   } catch (_) {}
 
   var releaseState = {
-    tag: "v0.6.764",
-    publishedAt: "2026-12-23T15:41:49Z",
-    setupName: "SLauncher-0.6.764-win-setup.exe",
-    setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher-0.6.764-win-setup.exe",
-    setupBytes: 83703530,
-    setupSha256: "64b5e204886e3358d507492e85d007fb4de63833cd7d85b25f4f06f69c52533a",
-    zipName: "SLauncher_v0.6.764.zip",
-    zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.764/SLauncher_v0.6.764.zip",
-    zipBytes: 82974826,
-    latestBody: "닉네임 위변조·중복 슬롯 자동 방어 강화 및 공유 차단 DB·전용 대기실 통제 추가",
+    tag: "v0.6.765",
+    publishedAt: "2026-12-24T00:20:30Z",
+    setupName: "SLauncher-0.6.765-win-setup.exe",
+    setupUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher-0.6.765-win-setup.exe",
+    setupBytes: 83775483,
+    setupSha256: "ae414bf3a0750ad72b25d067c5a81928bcd1047d26eb82d4aa6c4c57329f4299",
+    zipName: "SLauncher_v0.6.765.zip",
+    zipUrl: "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher_v0.6.765.zip",
+    zipBytes: 83057019,
+    latestBody: "인게임 프레임 유지력·백그라운드 CPU 점유율 대폭 최적화 및 대기실·참가 화면 맵 파일명 표시 안정화",
     repoSlug: "MOVINGSTART/SLauncher"
   };
 
