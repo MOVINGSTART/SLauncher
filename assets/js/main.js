@@ -356,6 +356,12 @@
       downloadBtnFmt: "{tag} 다운로드",
       copiedSha: "설치 파일 SHA-256 해시가 클립보드에 복사되었습니다.",
       noShaYet: "표시할 SHA-256 해시 정보가 아직 없습니다.",
+      klTitle: "K런처 오프라인 모드",
+      klPill: "무설치 포터블 (.zip) · 단독 실행",
+      klMeta: "v4.1.1 오프라인 단독 복구판 · kLauncher.zip · 29.5 MB · S런처 병행 호환",
+      klDownloadBtn: "K런처 오프라인 모드 다운로드",
+      klSubNote: "압축 해제 후 kLauncher.exe 실행",
+      copiedKlSha: "kLauncher.zip SHA-256 해시가 복사되었습니다.",
       grpPillLabel: "Custom Skin & Resource Guide",
       grpGuideTitle: "GRP 적용법",
       grpGuideSub: "일반 그림 파일(PNG·GIF)부터 리마스터 전용 .anim 스킨, 지형 타일, Iscript·콘솔 UI까지 S런처 안에서 몇 번의 클릭으로 안전하게 적용하고 미리보는 방법입니다.",
@@ -782,6 +788,12 @@
       downloadBtnFmt: "Download {tag}",
       copiedSha: "Installer SHA-256 copied to clipboard.",
       noShaYet: "SHA-256 hash is not available yet.",
+      klTitle: "KLauncher Offline Mode",
+      klPill: "Portable (.zip) · Standalone",
+      klMeta: "v4.1.1 Standalone Offline Edition · kLauncher.zip · 29.5 MB · Compatible alongside SLauncher",
+      klDownloadBtn: "Download KLauncher Offline (.zip)",
+      klSubNote: "Extract and run kLauncher.exe",
+      copiedKlSha: "kLauncher.zip SHA-256 copied to clipboard.",
       grpPillLabel: "Custom Skin & Resource Guide",
       grpGuideTitle: "GRP Skin Guide",
       grpGuideSub: "Step-by-step instructions to convert standard images (PNG/GIF), apply Remastered .anim skins, preview HD/SD sprites, edit terrain tiles, and restore vanilla graphics in one click.",
@@ -982,11 +994,11 @@
     if (!Array.isArray(assets)) return null;
     for (var i = 0; i < assets.length; i++) {
       var a = assets[i];
-      if (a && a.name && /\.zip$/i.test(a.name) && !/Native-/i.test(a.name)) return a;
+      if (a && a.name && /\.zip$/i.test(a.name) && !/Native-/i.test(a.name) && !/^kLauncher/i.test(a.name)) return a;
     }
     for (var j = 0; j < assets.length; j++) {
       var b = assets[j];
-      if (b && b.name && /\.zip$/i.test(b.name)) return b;
+      if (b && b.name && /\.zip$/i.test(b.name) && !/^kLauncher/i.test(b.name)) return b;
     }
     return null;
   }
@@ -1299,6 +1311,23 @@
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(sha).then(function () {
           showToast(dict.copiedSha);
+        });
+      }
+    });
+  }
+
+  var copyKlBtn = document.getElementById("btn-copy-kl-sha");
+  if (copyKlBtn) {
+    copyKlBtn.addEventListener("click", function () {
+      var dict = I18N[currentLang] || I18N.ko;
+      var sha = copyKlBtn.getAttribute("data-sha") || "";
+      if (!sha) {
+        showToast(dict.noShaYet);
+        return;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(sha).then(function () {
+          showToast(dict.copiedKlSha || dict.copiedSha);
         });
       }
     });

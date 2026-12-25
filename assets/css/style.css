@@ -733,6 +733,30 @@ body {
   margin-bottom: 18px;
 }
 
+.download-card-klauncher {
+  border-color: rgba(52, 211, 153, 0.34);
+  box-shadow: 0 18px 44px -16px rgba(16, 185, 129, 0.2);
+}
+
+.os-icon-klauncher {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(52, 211, 153, 0.35);
+  color: #34d399;
+}
+
+.btn-dl-klauncher {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  border: 1px solid rgba(110, 231, 183, 0.32);
+  box-shadow: 0 10px 24px -8px rgba(16, 185, 129, 0.45);
+}
+
+.btn-dl-klauncher:hover {
+  background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
 .os-badge-row {
   display: flex;
   align-items: center;
