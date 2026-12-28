@@ -3,27 +3,27 @@
     "minimumVersion":  "0.0.0",
     "force":  false,
     "tag_name":  "v0.6.767",
-    "pub_date":  "2026-12-28T14:42:16Z",
-    "notes":  "유즈맵 전용 방장 카운트다운 이탈 시 방 유지 \u0027시작만 취소\u0027, 배틀넷 방 입장 오류 해결·동일 닉네임 사칭 입장 차단, 101~500번 확장 친구 전체 귓말(/f m) 일괄 즉시 전송·Battle.net 7004 오류 방지, 서버 리플레이 재검증·비상 복구 및 친구 목록·백그라운드 최적화",
+    "pub_date":  "2026-12-28T15:43:09Z",
+    "notes":  "유즈맵 전용 방장 카운트다운 이탈 시 방 유지 \u0027시작만 취소\u0027, 배틀넷 방 입장 오류 해결·동일 닉네임 사칭 입장 차단, 방 검색 화면 렉·프레임 드랍 최적화, 101~500번 확장 친구 전체 귓말(/f m) 일괄 즉시 전송·Battle.net 7004 오류 방지, 서버 리플레이 재검증·비상 복구 및 친구 목록·백그라운드 최적화",
     "downloadUrl":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
-    "sha256":  "4a3c96269323df103b2141cd1365d7ac59d6877d1e091767883993e413732e4d",
+    "sha256":  "4fd01f92cd0786fae0b9c082f9f826f1305f722d07d4f523f9a79b12c9f50b85",
     "setup_file":  "SLauncher-0.6.767-win-setup.exe",
-    "setup_size":  84252506,
-    "setup_sha256":  "3f5a0c51cd0bf699b8a7150e177bea95c99bbb0edc7d59c7fd21f865085a5d5e",
+    "setup_size":  84363741,
+    "setup_sha256":  "a5f7c16db6aed268c61aa93d0298b9962498309064841bd2a4347a661bbf93ce",
     "setup_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe",
     "portable_file":  "SLauncher_v0.6.767.zip",
-    "portable_size":  83523802,
-    "portable_sha256":  "4a3c96269323df103b2141cd1365d7ac59d6877d1e091767883993e413732e4d",
+    "portable_size":  83635037,
+    "portable_sha256":  "4fd01f92cd0786fae0b9c082f9f826f1305f722d07d4f523f9a79b12c9f50b85",
     "portable_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
     "platforms":  {
                       "windows-x86_64":  {
                                              "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
-                                             "sha256":  "4a3c96269323df103b2141cd1365d7ac59d6877d1e091767883993e413732e4d",
+                                             "sha256":  "4fd01f92cd0786fae0b9c082f9f826f1305f722d07d4f523f9a79b12c9f50b85",
                                              "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe"
                                          },
                       "windows-x86":  {
                                           "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
-                                          "sha256":  "4a3c96269323df103b2141cd1365d7ac59d6877d1e091767883993e413732e4d",
+                                          "sha256":  "4fd01f92cd0786fae0b9c082f9f826f1305f722d07d4f523f9a79b12c9f50b85",
                                           "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe"
                                       }
                   }
