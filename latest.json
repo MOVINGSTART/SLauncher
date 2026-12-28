@@ -1,30 +1,30 @@
 {
-  "version": "0.6.765",
+  "version": "0.6.767",
   "minimumVersion": "0.0.0",
   "force": false,
-  "tag_name": "v0.6.765",
-  "pub_date": "2026-12-24T00:20:30Z",
-  "notes": "인게임 프레임 유지력·백그라운드 CPU 점유율 대폭 최적화 및 대기실·참가 화면 맵 파일명 표시 안정화",
-  "downloadUrl": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher_v0.6.765.zip",
-  "sha256": "0f0c7c9cddd3ac16bfd8868f441b6464171200fa2bd251fac6dd7febdf2440a4",
-  "setup_file": "SLauncher-0.6.765-win-setup.exe",
-  "setup_size": 83775483,
-  "setup_sha256": "ae414bf3a0750ad72b25d067c5a81928bcd1047d26eb82d4aa6c4c57329f4299",
-  "setup_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher-0.6.765-win-setup.exe",
-  "portable_file": "SLauncher_v0.6.765.zip",
-  "portable_size": 83057019,
-  "portable_sha256": "0f0c7c9cddd3ac16bfd8868f441b6464171200fa2bd251fac6dd7febdf2440a4",
-  "portable_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher_v0.6.765.zip",
+  "tag_name": "v0.6.767",
+  "pub_date": "2026-12-28T03:00:28Z",
+  "notes": "유즈맵 전용 방장 카운트다운 이탈 시 방 유지 '시작만 취소', 배틀넷 방 입장 오류 해결·동일 닉네임 사칭 입장 차단, 서버 리플레이 재검증·비상 복구 및 친구 목록·백그라운드 최적화",
+  "downloadUrl": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
+  "sha256": "2822edb15a18c246be6b04b894acffbe2973f11e1aa5c79d653dd3bae40604b5",
+  "setup_file": "SLauncher-0.6.767-win-setup.exe",
+  "setup_size": 84230862,
+  "setup_sha256": "d251543d32eef796926f9d5b99d32dfb1b803489327af522aebf5c7a970a8397",
+  "setup_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe",
+  "portable_file": "SLauncher_v0.6.767.zip",
+  "portable_size": 83502158,
+  "portable_sha256": "2822edb15a18c246be6b04b894acffbe2973f11e1aa5c79d653dd3bae40604b5",
+  "portable_url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher_v0.6.765.zip",
-      "sha256": "0f0c7c9cddd3ac16bfd8868f441b6464171200fa2bd251fac6dd7febdf2440a4",
-      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher-0.6.765-win-setup.exe"
+      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
+      "sha256": "2822edb15a18c246be6b04b894acffbe2973f11e1aa5c79d653dd3bae40604b5",
+      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe"
     },
     "windows-x86": {
-      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher_v0.6.765.zip",
-      "sha256": "0f0c7c9cddd3ac16bfd8868f441b6464171200fa2bd251fac6dd7febdf2440a4",
-      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.765/SLauncher-0.6.765-win-setup.exe"
+      "url": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
+      "sha256": "2822edb15a18c246be6b04b894acffbe2973f11e1aa5c79d653dd3bae40604b5",
+      "installer": "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe"
     }
   }
 }
