@@ -5,7 +5,6 @@
 - **공식 홈페이지**: https://movingstart.github.io/SLauncher/
 - **최신 다운로드 (`v0.6.767`)**: [설치 파일 (.exe)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe) · [무설치 포터블 (.zip)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip) · [전체 패치 내역](https://movingstart.github.io/SLauncher/changelog.html)
 - **K런처 오프라인 모드**: [kLauncher.zip 다운로드](https://movingstart.github.io/SLauncher/kLauncher.zip) *(v4.1.1 무설치 오프라인 단독 실행)*
-- **최신 업데이트 (`v0.6.767`)**: `유즈맵 전용 방장 카운트다운 이탈 시 방 유지 '시작만 취소', 배틀넷 방 입장 오류 해결·동일 닉네임 사칭 입장 차단, 서버 리플레이 재검증·비상 복구 및 친구 목록·백그라운드 최적화`
 
 ---
 
