@@ -10,7 +10,7 @@
   <meta property="og:description" content="StarCraft: Remastered 통합 런처 SLauncher의 전체 버전별 업데이트 기록" />
   <meta property="og:image" content="./assets/img/logo.png" />
   <link rel="icon" href="./favicon.ico" />
-  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.768-1" />
+  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.769-1" />
 </head>
 <body id="top" class="changelog-page">
   <div class="starfield" aria-hidden="true"></div>
@@ -103,7 +103,7 @@
             <div class="hero-pill cl-pill">
               <span data-i18n="clPillLabel">Release History</span>
               <span class="dot">·</span>
-              <span id="hero-version">v0.6.768</span>
+              <span id="hero-version">v0.6.769</span>
             </div>
             <h1 class="cl-title" data-i18n="patchTitle">패치 내역</h1>
             <p class="cl-subtitle" data-i18n="patchSub">
@@ -114,11 +114,11 @@
           <div class="cl-stat-cards">
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatLatest">현재 최신 버전</span>
-              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.768</strong>
+              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.769</strong>
             </div>
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatTotal">누적 릴리스 기록</span>
-              <strong id="cl-total-count" class="cl-stat-val">61</strong>
+              <strong id="cl-total-count" class="cl-stat-val">62</strong>
             </div>
           </div>
         </div>
@@ -164,9 +164,13 @@
           <div class="cl-sidebar-box">
             <div class="cl-sidebar-title" data-i18n="clSidebarTitle">버전 바로가기</div>
             <nav id="cl-version-nav" class="cl-version-nav">
-              <a href="#ver-v0-6-768" class="cl-ver-link active" data-target-ver="v0.6.768">
-                <span class="cl-ver-name">v0.6.768</span>
+              <a href="#ver-v0-6-769" class="cl-ver-link active" data-target-ver="v0.6.769">
+                <span class="cl-ver-name">v0.6.769</span>
                 <span class="cl-ver-dot-latest">NEW</span>
+              </a>
+              <a href="#ver-v0-6-768" class="cl-ver-link" data-target-ver="v0.6.768">
+                <span class="cl-ver-name">v0.6.768</span>
+                <span class="cl-ver-mini-date">12.30</span>
               </a>
               <a href="#ver-v0-6-767" class="cl-ver-link" data-target-ver="v0.6.767">
                 <span class="cl-ver-name">v0.6.767</span>
@@ -411,13 +415,13 @@
             </nav>
 
             <div class="cl-sidebar-cta">
-              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher-0.6.768-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
+              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.769/SLauncher-0.6.769-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                   <polyline points="7 10 12 15 17 10"/>
                   <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                <span id="btn-download-label">v0.6.768 다운로드</span>
+                <span id="btn-download-label">v0.6.769 다운로드</span>
               </a>
             </div>
           </div>
@@ -433,12 +437,41 @@
           </div>
 
           <div class="patch-timeline cl-rail-timeline">
-            <!-- v0.6.768 (Latest) -->
-            <article id="ver-v0-6-768" class="patch-card patch-card-latest" data-patch-ver="v0.6.768">
+            <!-- v0.6.769 (Latest) -->
+            <article id="ver-v0-6-769" class="patch-card patch-card-latest" data-patch-ver="v0.6.769">
+              <div class="patch-head">
+                <div class="patch-ver-group">
+                  <span class="patch-ver">v0.6.769</span>
+                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
+                </div>
+                <time class="patch-date" datetime="2026-12-30">2026.12.30</time>
+              </div>
+              <p class="patch-summary" data-i18n="p769Summary">응답 지연 시 관전자(Obs 1~4) 네이티브 블랙리스트·스풋 재조회 강퇴 보완, 자리표 미표시 '숨은 입장' 기형 방폭 감지·문전 차단 및 콜백 모듈 수명 고정, 방장 중계 송신자 충돌·전달 누락 검증 및 전용방 2단계 입장 홀드, 프로세스 완화 정책·실행 메모리 보호 감시 및 리플레이 압축·블록 무결성 강화</p>
+              <ul class="patch-list">
+                <li data-cat="fix">
+                  <span class="patch-tag tag-fix" data-i18n="tagFix">수정</span>
+                  <span data-i18n="p769Item1">응답 지연 시 관전자 슬롯(Obs 1~4) 네이티브 재조회 및 즉시 강퇴: 프로필·식별 응답이 지연되거나 중계(0x3A) 경로로 늦게 식별되는 관전자 슬롯까지 네이티브 백오프 재조회 및 스풋 대조 범위를 전체 12슬롯(선수 1~8·관전자 1~4)으로 확장하여, 지연 응답을 악용한 관전자 블랙리스트·사칭 회피를 즉시 차단합니다.</span>
+                </li>
+                <li data-cat="security">
+                  <span class="patch-tag tag-security" data-i18n="tagSecurity">보안</span>
+                  <span data-i18n="p769Item2">자리표 미표시 '숨은 입장' 기형 방폭 차단 및 콜백 모듈 수명 고정: 입장 요청 패킷 수신 후 대기실 자리표에 나타나지 않은 채 퇴장 통지를 보내거나 방 닫힘을 유발하는 유령 입장 패턴을 실시간 추적해 반복·비정상 출처를 문전 차단(DoorGuard)에 자동 등재하며, 핵심 보호 콜백 등록 전 모듈 메모리 수명 고정(Pinning) 검증을 적용해 해제 후 호출 위험을 원천 차단했습니다.</span>
+                </li>
+                <li data-cat="security">
+                  <span class="patch-tag tag-security" data-i18n="tagSecurity">보안</span>
+                  <span data-i18n="p769Item3">방장 중계 송신자·식별자 충돌 검증 및 전용방 2단계 입장 홀드: 중계 경로에서 동일 슬롯의 0x3A 배틀태그·식별자가 도중에 바뀌거나 슬롯 간 중복·전달 누락이 발생하는 중계 위조 징후를 즉시 감지·제재하며, 전용방 통제 시 방 정보가 확정되기 전 초기 구간부터 선수와 관전자 전 슬롯의 입장을 2단계로 검증해 미인증 우회 입장을 막습니다.</span>
+                </li>
+                <li data-cat="security">
+                  <span class="patch-tag tag-security" data-i18n="tagSecurity">보안</span>
+                  <span data-i18n="p769Item4">프로세스 완화 정책·콜백 메모리 보호 감시, 피강퇴 판별 정밀화 및 리플레이 무결성 검증 강화: 프로세스 완화 정책(DEP·ASLR·CFG·ACG·서명) 진단과 핵심 콜백 영역의 비정상 실행·쓰기(RWX) 및 개인 메모리 우회 후킹 감시를 추가하고, 방폭·연결 끊김과 실제 방장 강퇴를 엄격히 구분해 오등록을 방지했습니다. 또한 클라이언트·서버 리플레이 검증기에 64MB 파일·8MB 명령 스트림 상한, 섹션 CRC·블록 길이 검증 및 압축 폭탄(Decompression Bomb) 방어를 적용했습니다.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- v0.6.768 -->
+            <article id="ver-v0-6-768" class="patch-card" data-patch-ver="v0.6.768">
               <div class="patch-head">
                 <div class="patch-ver-group">
                   <span class="patch-ver">v0.6.768</span>
-                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
                 </div>
                 <time class="patch-date" datetime="2026-12-30">2026.12.30</time>
               </div>
@@ -1941,6 +1974,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./assets/js/main.js?v=0.6.768-1"></script>
+  <script src="./assets/js/main.js?v=0.6.769-1"></script>
 </body>
 </html>
