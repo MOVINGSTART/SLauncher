@@ -3,7 +3,7 @@
 스타크래프트 리마스터 (StarCraft: Remastered)
 
 - **공식 홈페이지**: https://movingstart.github.io/SLauncher/
-- **최신 다운로드 (`v0.6.767`)**: [설치 파일 (.exe)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe) · [무설치 포터블 (.zip)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip) · [전체 패치 내역](https://movingstart.github.io/SLauncher/changelog.html)
+- **최신 다운로드 (`v0.6.768`)**: [설치 파일 (.exe)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher-0.6.768-win-setup.exe) · [무설치 포터블 (.zip)](https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher_v0.6.768.zip) · [전체 패치 내역](https://movingstart.github.io/SLauncher/changelog.html)
 - **K런처 오프라인 모드**: [kLauncher.zip 다운로드](https://movingstart.github.io/SLauncher/kLauncher.zip) *(v4.1.1 무설치 오프라인 단독 실행)*
 
 ---

@@ -10,7 +10,7 @@
   <meta property="og:description" content="StarCraft: Remastered 통합 런처 SLauncher의 전체 버전별 업데이트 기록" />
   <meta property="og:image" content="./assets/img/logo.png" />
   <link rel="icon" href="./favicon.ico" />
-  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.767-1" />
+  <link rel="stylesheet" href="./assets/css/style.css?v=0.6.768-1" />
 </head>
 <body id="top" class="changelog-page">
   <div class="starfield" aria-hidden="true"></div>
@@ -103,7 +103,7 @@
             <div class="hero-pill cl-pill">
               <span data-i18n="clPillLabel">Release History</span>
               <span class="dot">·</span>
-              <span id="hero-version">v0.6.767</span>
+              <span id="hero-version">v0.6.768</span>
             </div>
             <h1 class="cl-title" data-i18n="patchTitle">패치 내역</h1>
             <p class="cl-subtitle" data-i18n="patchSub">
@@ -114,11 +114,11 @@
           <div class="cl-stat-cards">
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatLatest">현재 최신 버전</span>
-              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.767</strong>
+              <strong id="cl-latest-ver" class="cl-stat-val accent">v0.6.768</strong>
             </div>
             <div class="cl-stat-box">
               <span class="cl-stat-label" data-i18n="clStatTotal">누적 릴리스 기록</span>
-              <strong id="cl-total-count" class="cl-stat-val">60</strong>
+              <strong id="cl-total-count" class="cl-stat-val">61</strong>
             </div>
           </div>
         </div>
@@ -164,9 +164,13 @@
           <div class="cl-sidebar-box">
             <div class="cl-sidebar-title" data-i18n="clSidebarTitle">버전 바로가기</div>
             <nav id="cl-version-nav" class="cl-version-nav">
-              <a href="#ver-v0-6-767" class="cl-ver-link active" data-target-ver="v0.6.767">
-                <span class="cl-ver-name">v0.6.767</span>
+              <a href="#ver-v0-6-768" class="cl-ver-link active" data-target-ver="v0.6.768">
+                <span class="cl-ver-name">v0.6.768</span>
                 <span class="cl-ver-dot-latest">NEW</span>
+              </a>
+              <a href="#ver-v0-6-767" class="cl-ver-link" data-target-ver="v0.6.767">
+                <span class="cl-ver-name">v0.6.767</span>
+                <span class="cl-ver-mini-date">12.28</span>
               </a>
               <a href="#ver-v0-6-766" class="cl-ver-link" data-target-ver="v0.6.766">
                 <span class="cl-ver-name">v0.6.766</span>
@@ -407,13 +411,13 @@
             </nav>
 
             <div class="cl-sidebar-cta">
-              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
+              <a id="btn-download-setup" href="https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher-0.6.768-win-setup.exe" class="btn btn-primary btn-sm cl-dl-btn">
                 <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                   <polyline points="7 10 12 15 17 10"/>
                   <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
-                <span id="btn-download-label">v0.6.767 다운로드</span>
+                <span id="btn-download-label">v0.6.768 다운로드</span>
               </a>
             </div>
           </div>
@@ -429,12 +433,41 @@
           </div>
 
           <div class="patch-timeline cl-rail-timeline">
-            <!-- v0.6.767 (Latest) -->
-            <article id="ver-v0-6-767" class="patch-card patch-card-latest" data-patch-ver="v0.6.767">
+            <!-- v0.6.768 (Latest) -->
+            <article id="ver-v0-6-768" class="patch-card patch-card-latest" data-patch-ver="v0.6.768">
+              <div class="patch-head">
+                <div class="patch-ver-group">
+                  <span class="patch-ver">v0.6.768</span>
+                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
+                </div>
+                <time class="patch-date" datetime="2026-12-30">2026.12.30</time>
+              </div>
+              <p class="patch-summary" data-i18n="p768Summary">Battle.net 바로 접속 및 이전 방장 새 방 자동 따라가기·/따라가기 명령어 추가, 응답 지연 블랙리스트 회피 차단·개명 방장 추적·중계(0x3A) 스풋 증거 수집, 드랍·방폭 실시간 블랙박스 서버 교차 역추적·콜백 후킹 감시·로그 마스킹 및 친구 목록 공개·비공개 방·단일 알림 개선</p>
+              <ul class="patch-list">
+                <li data-cat="new">
+                  <span class="patch-tag tag-new" data-i18n="tagNew">신규</span>
+                  <span data-i18n="p768Item1">Battle.net 바로 접속 및 연속방 자동 따라가기·/따라가기 명령어: 실행 화면(빠른 시작 창)에서 접속 서버와 접속 닉네임을 선택해 게임 구동 시 배틀넷 채널까지 자동 진입하는 'Battle.net 바로 접속' 옵션을 추가했습니다. 또한 연속 유즈맵 종료 후 직전 방장이 새 공개방을 만들면 방 제목·맵이 바뀌어도 5분간 자동 추적해 합류(방장 강퇴·직접 방 생성 시 자동 해제)하며, 채널·대기실 채팅에서 '/따라가기 닉네임'(/follow, 한글 닉네임 지원) 명령어로 지인이 있는 공개방에 즉시 입장할 수 있습니다.</span>
+                </li>
+                <li data-cat="security">
+                  <span class="patch-tag tag-security" data-i18n="tagSecurity">보안</span>
+                  <span data-i18n="p768Item2">응답 지연 블랙리스트 회피 차단·개명 방장 추적 및 중계(0x3A) 스풋 증거 수집: 프로필·식별 응답이 지연될 때 조회 실패로 넘기지 않고 백오프 재조회해 블랙리스트 자동 강퇴 누락을 차단하며, 차단·맞강퇴 대상 방장이 닉네임을 변경한 경우 새 별칭까지 자동 갱신·추적해 방 목록 숨김을 유지합니다(서버 전환 시 조회 캐시 초기화). 아울러 방장·TURN 중계 경로에서도 슬롯별 패킷 송수신과 0x3A 배틀태그·고유 식별자 대조·미수집 증거를 기록해 중계 우회 스푸핑·사칭을 즉시 차단합니다.</span>
+                </li>
+                <li data-cat="security">
+                  <span class="patch-tag tag-security" data-i18n="tagSecurity">보안</span>
+                  <span data-i18n="p768Item3">드랍핵·방폭 실시간 블랙박스 서버 교차 역추적 및 콜백 후킹 감시·로그 마스킹: 강제 튕김·위조 드랍·방폭 발생 시 직전 16초간 슬롯별 송수신·차단·침묵 시간과 방 지문·턴·동기화 해시를 링버퍼 블랙박스에 기록하고 서버에서 타 참가자 기록과 교차 대조해 공격자를 역추적·공유 차단으로 자동 승격합니다. 또한 비방장 강퇴 시도를 원천 차단하고 방장 권한·방 세대·슬롯 세대 검증 강퇴로 일원화했으며, 외부 모듈의 끊김창·강퇴 콜백 후킹 변조 실시간 감시와 진단 로그·업로드 민감정보(IP·사용자 경로·토큰) 자동 마스킹을 적용했습니다.</span>
+                </li>
+                <li data-cat="fix">
+                  <span class="patch-tag tag-fix" data-i18n="tagFix">수정</span>
+                  <span data-i18n="p768Item4">친구 목록 공개·비공개 방 구분, 방 참가 단일 알림 및 채널 입퇴장 문구 정리: 친구 목록에서 공개 방과 암호가 설정된 비공개 방을 정확히 판별해 표시하고, 친구 방 참가 시 암호 유무와 일치하는 안내 문구 1개만 출력되도록 중복 알림을 제거했습니다. 또한 인게임·대기실·채널에서 불필요한 '??? 채널에 입장/퇴장' 문구가 출력되지 않도록 억제하고 친구 목록 100명 표시 제한 옵션 안내를 정리했습니다.</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- v0.6.767 -->
+            <article id="ver-v0-6-767" class="patch-card" data-patch-ver="v0.6.767">
               <div class="patch-head">
                 <div class="patch-ver-group">
                   <span class="patch-ver">v0.6.767</span>
-                  <span class="patch-badge badge-latest" data-i18n="patchBadgeLatest">최신 업데이트</span>
                 </div>
                 <time class="patch-date" datetime="2026-12-28">2026.12.28</time>
               </div>
@@ -1908,6 +1941,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./assets/js/main.js?v=0.6.767-1"></script>
+  <script src="./assets/js/main.js?v=0.6.768-1"></script>
 </body>
 </html>

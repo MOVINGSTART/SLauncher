@@ -1,30 +1,30 @@
 {
-    "version":  "0.6.767",
+    "version":  "0.6.768",
     "minimumVersion":  "0.0.0",
     "force":  false,
-    "tag_name":  "v0.6.767",
-    "pub_date":  "2026-12-28T15:43:09Z",
-    "notes":  "유즈맵 전용 방장 카운트다운 이탈 시 방 유지 \u0027시작만 취소\u0027, 배틀넷 방 입장 오류 해결·동일 닉네임 사칭 입장 차단, 방 검색 화면 렉·프레임 드랍 최적화, 101~500번 확장 친구 전체 귓말(/f m) 일괄 즉시 전송·Battle.net 7004 오류 방지, 서버 리플레이 재검증·비상 복구 및 친구 목록·백그라운드 최적화",
-    "downloadUrl":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
-    "sha256":  "4fd01f92cd0786fae0b9c082f9f826f1305f722d07d4f523f9a79b12c9f50b85",
-    "setup_file":  "SLauncher-0.6.767-win-setup.exe",
-    "setup_size":  84363741,
-    "setup_sha256":  "a5f7c16db6aed268c61aa93d0298b9962498309064841bd2a4347a661bbf93ce",
-    "setup_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe",
-    "portable_file":  "SLauncher_v0.6.767.zip",
-    "portable_size":  83635037,
-    "portable_sha256":  "4fd01f92cd0786fae0b9c082f9f826f1305f722d07d4f523f9a79b12c9f50b85",
-    "portable_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
+    "tag_name":  "v0.6.768",
+    "pub_date":  "2026-12-29T16:30:00Z",
+    "notes":  "Battle.net 바로 접속 및 이전 방장 새 방 자동 따라가기·/따라가기 명령어 추가, 응답 지연 블랙리스트 회피 차단·개명 방장 추적·중계(0x3A) 스풋 증거 수집, 드랍·방폭 실시간 블랙박스 서버 교차 역추적·콜백 후킹 감시·로그 마스킹 및 친구 목록 공개·비공개 방·단일 알림 개선",
+    "downloadUrl":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher_v0.6.768.zip",
+    "sha256":  "06e499fa8da036423688419e9c7e315379a27cde8ffa91c1e337f6acad2728c8",
+    "setup_file":  "SLauncher-0.6.768-win-setup.exe",
+    "setup_size":  84829971,
+    "setup_sha256":  "70425bdad1ebe048428fe88378d269307d181be8deb9db9930df355403f08164",
+    "setup_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher-0.6.768-win-setup.exe",
+    "portable_file":  "SLauncher_v0.6.768.zip",
+    "portable_size":  84096147,
+    "portable_sha256":  "06e499fa8da036423688419e9c7e315379a27cde8ffa91c1e337f6acad2728c8",
+    "portable_url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher_v0.6.768.zip",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
-                                             "sha256":  "4fd01f92cd0786fae0b9c082f9f826f1305f722d07d4f523f9a79b12c9f50b85",
-                                             "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe"
+                                             "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher_v0.6.768.zip",
+                                             "sha256":  "06e499fa8da036423688419e9c7e315379a27cde8ffa91c1e337f6acad2728c8",
+                                             "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher-0.6.768-win-setup.exe"
                                          },
                       "windows-x86":  {
-                                          "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher_v0.6.767.zip",
-                                          "sha256":  "4fd01f92cd0786fae0b9c082f9f826f1305f722d07d4f523f9a79b12c9f50b85",
-                                          "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.767/SLauncher-0.6.767-win-setup.exe"
+                                          "url":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher_v0.6.768.zip",
+                                          "sha256":  "06e499fa8da036423688419e9c7e315379a27cde8ffa91c1e337f6acad2728c8",
+                                          "installer":  "https://github.com/MOVINGSTART/SLauncher/releases/download/v0.6.768/SLauncher-0.6.768-win-setup.exe"
                                       }
                   }
 }
